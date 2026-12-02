@@ -1,0 +1,74 @@
+---
+interface Props { lang: 'ja' | 'en' }
+const { lang } = Astro.props;
+const en = lang === 'en';
+const modules = import.meta.glob('../content/blog/*/news/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string,string>;
+const routes = import.meta.glob('../pages/*/news/*.astro');
+const cards = Object.entries(modules).flatMap(([path,raw]) => {
+  if (!path.includes('/blog/'+lang+'/news/')) return [];
+  const name = path.split('/').pop() || '';
+  const slug = name.replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/\.md$/, '');
+  if (!routes['../pages/'+lang+'/news/'+slug+'.astro']) return [];
+  const front = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] || '';
+  const field = (key:string) => (front.match(new RegExp('^'+key+':\\s*(.+)$','m'))?.[1] || '').trim().replace(/^["']|["']$/g,'');
+  if (field('status') !== 'published') return [];
+  const image = raw.match(/!\[([^\]]*)\]\(([^)\s]+)\)/);
+  const src = image?.[2] || '';
+  const safeImage = /^(\/[^/]|https:\/\/news\.ryukyu-tane\.com\/)/.test(src) ? src : '';
+  return [{title:field('title'),date:field('date'),category: en ? 'Community & education' : (field('category') === 'お知らせ' ? '教育・地域実践' : field('category') || '地域実践'),href:'/'+lang+'/news/'+slug+'/',image:safeImage,alt:image?.[1] || '',note:''}];
+});
+cards.push({title:en?'Connecting the Sadoyama Family Across Generations':'時を越えてつながる佐渡山家の系譜',date:'2026-11-27',category:en?'History & culture':'文化・歴史',href:'/'+lang+'/history/sadoyama-genealogy/',image:'/14505EA8-68E8-47E8-B646-8D6A65B9F06F.png',alt:en?'Genealogy cover, AI-assisted reconstruction':'家譜表紙（AI補整版）',note:en?'AI-assisted illustration':'AI補整画像'});
+cards.sort((a,b)=>b.date.localeCompare(a.date));
+const [lead,...rest] = cards;
+---
+<div class="magazine">
+  <div class="mag-intro">
+    <p class="eyebrow">WORLD2 / OKINAWA RENAISSANCE</p>
+    <h1>{en?'Okinawa, in its own words.':'沖縄の現場から見えるリアルを、世界へ届ける'}</h1>
+    <p>{en?'Stories, practical knowledge and voices from local communities.':'地域の営み、教育、文化、暮らしの知恵を、未来へつなぐ。'}</p>
+  </div>
+  <section aria-labelledby="latest-heading">
+    <div class="section-heading"><h2 id="latest-heading">{en?'Latest stories':'最新記事'}</h2><span>FIELD NOTES</span></div>
+    {lead && <a class="lead-story" href={lead.href}>
+      {lead.image && <img src={lead.image} alt={lead.alt} decoding="async" fetchpriority="high" />}
+      <div class="lead-copy"><span class="story-category">{lead.category}</span><time datetime={lead.date}>{lead.date.replace(/-/g,'.')}</time><h3>{lead.title}</h3>{lead.note && <small>{lead.note}</small>}<span class="read-more">{en?'Read story':'記事を読む'} →</span></div>
+    </a>}
+    <div class="story-grid">
+      {rest.map(item=><a class="story" href={item.href}>
+        {item.image ? <img src={item.image} alt={item.alt} loading="lazy" decoding="async" /> : <div class="story-placeholder" aria-hidden="true">WORLD2</div>}
+        <div class="story-copy"><span class="story-category">{item.category}</span><time datetime={item.date}>{item.date.replace(/-/g,'.')}</time><h3>{item.title}</h3>{item.note && <small>{item.note}</small>}</div>
+      </a>)}
+    </div>
+  </section>
+  {!en && <section aria-labelledby="memory-heading"><div class="section-heading"><h2 id="memory-heading">沖縄の記憶</h2><span>MEMORIES</span></div><a class="memory-story" href="/ja/series-f/2026-06-25-sata-andagi/"><span>文化・暮らし</span><h3>サーターアンダギーと廃油の記憶</h3><span>記事を読む →</span></a></section>}
+</div>
+<style>
+.magazine { --accent:#a53b2d; max-width: 100%; }
+:global(body[data-theme='dark']) .magazine { --accent:#f3a598; }
+.mag-intro { padding: clamp(1rem,4vw,3rem) 0 2rem; border-bottom:1px solid var(--border); }
+.eyebrow { font-size:.75rem; font-weight:700; letter-spacing:.16em; color:var(--accent); margin-bottom:.8rem; }
+.mag-intro h1 { font-family: Georgia,'Noto Sans JP',serif; font-size:clamp(1.6rem,4vw,2.7rem); line-height:1.45; max-width:23em; margin-bottom:1rem; }
+.mag-intro p:last-child { margin:0; opacity:.85; }
+.section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; border-bottom:2px solid var(--link); margin:2rem 0 1rem; padding-bottom:.5rem; }
+.section-heading h2 { margin:0; font-size:1.3rem; }
+.section-heading span { color:var(--accent); font-size:.72rem; letter-spacing:.12em; font-weight:700; }
+.lead-story,.story,.memory-story { display:block; color:var(--text); text-decoration:none; border:1px solid var(--border); background:var(--bg); overflow:hidden; }
+.lead-story:hover h3,.story:hover h3,.memory-story:hover h3 { text-decoration:underline; text-underline-offset:.2em; }
+.lead-story:focus-visible,.story:focus-visible,.memory-story:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+.lead-story { display:grid; grid-template-columns:1.2fr 1fr; align-items:center; }
+.lead-story img { width:100%; height:100%; max-height:400px; aspect-ratio:4/3; object-fit:contain; background:var(--border); display:block; }
+.lead-copy { padding:clamp(1rem,3vw,2rem); }
+.story-category { color:var(--accent); display:block; font-size:.82rem; font-weight:700; margin-bottom:.35rem; }
+time { font-size:.8rem; opacity:.8; display:block; }
+h3 { margin:.4rem 0; line-height:1.55; font-size:1rem; }
+.lead-copy h3 { font-size:clamp(1.2rem,2.5vw,1.65rem); }
+.read-more { display:block; color:var(--accent); font-weight:700; margin-top:1rem; font-size:.9rem; }
+.story-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-top:1rem; }
+.story img,.story-placeholder { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; background:var(--border); }
+.story-placeholder { display:grid; place-items:center; font-family:Georgia,serif; letter-spacing:.12em; }
+.story-copy { padding:1rem; }
+small { display:block; opacity:.8; font-size:.78rem; }
+.memory-story { padding:1.2rem; border-left:4px solid var(--accent); }
+.memory-story span { font-size:.8rem; color:var(--accent); }
+@media(max-width:600px){.lead-story{grid-template-columns:1fr}.lead-story img{max-height:300px;aspect-ratio:4/3}.story-grid{grid-template-columns:1fr;gap:.8rem}.story{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center}.story img,.story-placeholder{height:100%;min-height:110px;aspect-ratio:auto}.story-copy{padding:.7rem}.story h3{font-size:.94rem}.section-heading span{font-size:.65rem}}
+</style>

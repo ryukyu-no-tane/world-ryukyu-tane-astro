@@ -1,6 +1,8 @@
 ---
+import ImageDialog from '../components/ImageDialog.astro';
 interface Props {
   title: string;
+  wide?: boolean;
   description?: string;
   seoTitle?: string;
   image?: string;
@@ -84,10 +86,10 @@ const structuredData = article ? {
       </nav>
     </div>
     <nav class="series-nav">
-      <a href={isEnglish ? '/en/news/260708-tosyokan/' : '/ja/news/260708-tosyokan/'}>
+      <a href={isEnglish ? '/en/' : '/ja/'}>
         {isEnglish ? '📰 Latest News' : '📰 最新記事'}
       </a>
-      {!isEnglish && <a href="/ja/series-f/">🎙 沖縄の記憶</a>}
+      {!isEnglish && <a href="/ja/series-f/2026-06-25-sata-andagi/">🎙 沖縄の記憶</a>}
     </nav>
   </header>
 
@@ -110,9 +112,10 @@ const structuredData = article ? {
     </div>
   </div>
 
-  <main>
+  <main class:list={[Astro.props.wide && 'magazine-main']}>
     <slot />
   </main>
+  <ImageDialog en={isEnglish} />
 
   <footer>
     <p>© 2026 琉球のタネ / Ryukyu no Tane</p>

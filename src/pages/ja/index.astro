@@ -1,51 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import MagazineHome from '../../components/MagazineHome.astro';
 ---
-<BaseLayout title="琉球のタネ">
-  <div class="hero">
-    <h1>沖縄の現場から見えるリアルを、世界へ届ける</h1>
-    </div>
-  <section>
-    <h2>📰 最新記事</h2>
-    <ul>
-      <li>
-        <span class="date">2026年12月1日</span>
-        <a href="/ja/news/261130-yomitan-youth-center/">【現地取材特集】子どもたちの小さな一歩を支える人々 ― 読谷村青少年センターの取り組み</a>
-      </li>
-      <li>
-        <span class="date">2026年11月27日</span>
-        <a href="/ja/history/sadoyama-genealogy/">時を越えてつながる佐渡山家の系譜</a>
-      </li>
-      <li>
-        <span class="date">2026年7月28日</span>
-        <a href="/ja/news/260708-tosyokan/">中部学校図書館協議会 研修会への登壇報告</a>
-      </li>
-      <li>
-        <span class="date">2026年6月11日</span>
-        <a href="/ja/news/260611-kcs/">喜名キャリア教育学校プロジェクト 第1回地域連携会議</a>
-      </li>
-      <li>
-        <span class="date">2026年5月23日</span>
-        <a href="/ja/news/260523-unnachu/">うんな中学校PTA講演会「子どもの可能性を開くキッカケ」</a>
-      </li>
-    </ul>
-  </section>
-  <section>
-    <h2>🎙 沖縄の記憶</h2>
-    <ul>
-      <li><a href="/ja/series-f/2026-06-25-sata-andagi/">サーターアンダギーと廃油の記憶</a></li>
-    </ul>
-  </section>
+<BaseLayout title="琉球のタネ" lang="ja" wide={true}>
+  <MagazineHome lang="ja" />
 </BaseLayout>
-
-<style>
-.hero { text-align: center; padding: 3rem 0 2rem; }
-.hero h1 { font-size: 1.6rem; }
-.by { color: #999; margin-top: 0.5rem; }
-h2 { margin: 2rem 0 1rem; }
-ul { list-style: none; }
-li { padding: 0.5rem 0; border-bottom: 1px solid #eee; }
-.date { display: block; color: #777; font-size: 0.8rem; }
-a { color: #1a1a2e; text-decoration: none; }
-a:hover { text-decoration: underline; }
-</style>

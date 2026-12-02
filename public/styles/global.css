@@ -2,7 +2,7 @@
 
 /* テーマ変数 */
 body[data-theme='default'] {
-  --bg: #fff; --text: #333; --header-bg: #1a1a2e; --link: #1a1a2e; --border: #eee;
+  --bg: #fbf7ef; --text: #23313c; --header-bg: #23384d; --link: #23384d; --border: #ddd6c8;
 }
 body[data-theme='dark'] {
   --bg: #1a1a2e; --text: #e8e8e8; --header-bg: #0d0d1a; --link: #88aaff; --border: #333;
@@ -113,3 +113,20 @@ blockquote {
 .theme-btn.default { background: #fff; color: #333; }
 .theme-btn.dark { background: #1a1a2e; color: #fff; }
 .theme-btn.warm { background: #fdf6ec; color: #3d2b1f; }
+
+/* WORLD2 magazine and accessible image viewer */
+body:not([data-theme]) { --bg:#fbf7ef; --text:#23313c; --header-bg:#23384d; --link:#23384d; --border:#ddd6c8; }
+.magazine-main { max-width:1100px; }
+.image-thumbnail { display:block; width:min(100%,280px); margin:1.3rem auto; border:1px solid var(--border); background:var(--bg); color:var(--text); border-radius:8px; cursor:zoom-in; padding:.35rem; font:inherit; }
+.image-thumbnail-flyer { width:min(100%,220px); }
+.article-body .image-thumbnail img { width:100%; height:auto; margin:0; border-radius:5px; }
+.image-thumbnail-hint { display:block; padding:.35rem; font-size:.8rem; text-align:center; }
+.image-thumbnail:focus-visible { outline:3px solid #a53b2d; outline-offset:3px; }
+#article-image-dialog { position:fixed; inset:0; margin:auto; width:min(94vw,1000px); max-width:94vw; max-height:92dvh; overflow:auto; padding:2.8rem .8rem 1rem; background:#161d25; color:#fff; border:1px solid #64748b; border-radius:8px; text-align:center; }
+#article-image-dialog::backdrop { background:rgba(0,0,0,.8); }
+#article-image-dialog img { display:block; width:auto; max-width:100%; max-height:72dvh; object-fit:contain; margin:0 auto; }
+#article-image-dialog .image-dialog-close { position:absolute; right:.5rem; top:.25rem; width:44px; height:44px; background:transparent; color:#fff; border:0; font-size:2rem; cursor:pointer; }
+#article-image-dialog .image-dialog-caption { color:#fff; margin:.65rem 0 .2rem; font-size:.9rem; }
+#article-image-dialog a { color:#fff; font-size:.85rem; }
+body:has(#article-image-dialog[open]) { overflow:hidden; }
+@media(max-width:600px){header{padding:1rem}.header-inner{gap:.5rem}.logo-sub{display:block;margin:0}.lang-nav{white-space:nowrap}main{padding:0 1rem;margin:1.2rem auto}.ui-controls{bottom:1rem;right:1rem}}

@@ -1,0 +1,43 @@
+---
+const { en = false } = Astro.props;
+---
+<dialog id="article-image-dialog" aria-label={en ? 'Enlarged image' : '画像の拡大表示'}>
+  <button type="button" class="image-dialog-close" autofocus aria-label={en ? 'Close' : '閉じる'}>×</button>
+  <img alt="" />
+  <p class="image-dialog-caption"></p>
+  <a class="image-dialog-original" target="_blank" rel="noopener noreferrer">{en ? 'Open original image' : '元画像を開く'}</a>
+</dialog>
+<script is:inline define:vars={{en}}>
+(() => {
+  const dialog = document.getElementById('article-image-dialog');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  const photo = dialog.querySelector('img');
+  const caption = dialog.querySelector('.image-dialog-caption');
+  const original = dialog.querySelector('.image-dialog-original');
+  const close = dialog.querySelector('button');
+  let trigger = null;
+  document.querySelectorAll('.article-body img').forEach(img => {
+    if (img.closest('a,button')) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'image-thumbnail' + (img.getAttribute('src')?.includes('thank-you-flyer') ? ' image-thumbnail-flyer' : '');
+    button.setAttribute('aria-label', (en ? 'Enlarge: ' : '拡大表示：') + (img.alt || ''));
+    img.before(button); button.append(img);
+    const hint = document.createElement('span');
+    hint.className = 'image-thumbnail-hint';
+    hint.textContent = en ? 'Tap to enlarge' : 'タップして拡大';
+    button.append(hint);
+    button.addEventListener('click', () => {
+      trigger = button;
+      photo.src = img.currentSrc || img.src;
+      photo.alt = img.alt;
+      caption.textContent = img.alt;
+      original.href = photo.src;
+      dialog.showModal();
+    });
+  });
+  close.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => { if(event.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => { photo.removeAttribute('src'); trigger?.focus(); });
+})();
+</script>

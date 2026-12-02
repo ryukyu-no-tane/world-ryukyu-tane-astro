@@ -1,4 +1,5 @@
 ---
+import EnglishLearning from '../components/EnglishLearning.astro';
 import ImageDialog from '../components/ImageDialog.astro';
 interface Props {
   title: string;
@@ -114,6 +115,7 @@ const structuredData = article ? {
   </div>
 
   <main class:list={[Astro.props.wide && 'magazine-main']}>
+    {isEnglish && Astro.url.pathname.startsWith('/en/news/') && <EnglishLearning />}
     <slot />
   </main>
   <ImageDialog en={isEnglish} />

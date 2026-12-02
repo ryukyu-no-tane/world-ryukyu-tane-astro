@@ -1,0 +1,332 @@
+{
+  "strength": {
+    "reading": "ストレングス",
+    "meaning": "強み",
+    "pos": "名詞",
+    "plain": "Something you are good at."
+  },
+  "competence": {
+    "reading": "コンピテンス",
+    "meaning": "物事をうまく行う力",
+    "pos": "名詞",
+    "plain": "The ability to do something well."
+  },
+  "intelligence": {
+    "reading": "インテリジェンス",
+    "meaning": "知能",
+    "pos": "名詞",
+    "plain": "The ability to learn and understand."
+  },
+  "theory": {
+    "reading": "セオリー",
+    "meaning": "理論",
+    "pos": "名詞",
+    "plain": "An idea that explains something."
+  },
+  "questionnaire": {
+    "reading": "クエスチョネア",
+    "meaning": "アンケート",
+    "pos": "名詞",
+    "plain": "A set of questions for people to answer."
+  },
+  "criticism": {
+    "reading": "クリティシズム",
+    "meaning": "批判",
+    "pos": "名詞",
+    "plain": "Words about what someone did wrong."
+  },
+  "praise": {
+    "reading": "プレイズ",
+    "meaning": "ほめること",
+    "pos": "名詞・動詞",
+    "plain": "Words that show you think someone did well."
+  },
+  "effort": {
+    "reading": "エフォート",
+    "meaning": "努力",
+    "pos": "名詞",
+    "plain": "Hard work to do something."
+  },
+  "process": {
+    "reading": "プロセス",
+    "meaning": "過程",
+    "pos": "名詞",
+    "plain": "The steps you take to do something."
+  },
+  "confidence": {
+    "reading": "コンフィデンス",
+    "meaning": "自信",
+    "pos": "名詞",
+    "plain": "A feeling that you can do something."
+  },
+  "guardian": {
+    "reading": "ガーディアン",
+    "meaning": "保護者",
+    "pos": "名詞",
+    "plain": "A person who takes care of a child."
+  },
+  "theme": {
+    "reading": "テーマ",
+    "meaning": "主題",
+    "pos": "名詞",
+    "plain": "The main idea of a talk or story."
+  },
+  "entrance": {
+    "reading": "エントランス",
+    "meaning": "入学・入口",
+    "pos": "名詞",
+    "plain": "The act of entering a place or school."
+  },
+  "movement": {
+    "reading": "ムーブメント",
+    "meaning": "身体の動き",
+    "pos": "名詞",
+    "plain": "Moving your body."
+  },
+  "attention": {
+    "reading": "アテンション",
+    "meaning": "注意・関心",
+    "pos": "名詞",
+    "plain": "Careful thought about someone or something."
+  },
+  "network": {
+    "reading": "ネットワーク",
+    "meaning": "連携の仕組み",
+    "pos": "名詞",
+    "plain": "People or groups that work together."
+  },
+  "welfare": {
+    "reading": "ウェルフェア",
+    "meaning": "福祉",
+    "pos": "名詞",
+    "plain": "Help for people to live well."
+  },
+  "council": {
+    "reading": "カウンシル",
+    "meaning": "協議会",
+    "pos": "名詞",
+    "plain": "A group that meets to make decisions."
+  },
+  "chamber": {
+    "reading": "チェインバー",
+    "meaning": "会議所（商工会議所など）",
+    "pos": "名詞",
+    "plain": "An organization for people in business."
+  },
+  "commerce": {
+    "reading": "コマース",
+    "meaning": "商業",
+    "pos": "名詞",
+    "plain": "Buying and selling things."
+  },
+  "workplace": {
+    "reading": "ワークプレイス",
+    "meaning": "職場",
+    "pos": "名詞",
+    "plain": "A place where people work."
+  },
+  "greeting": {
+    "reading": "グリーティング",
+    "meaning": "あいさつ",
+    "pos": "名詞",
+    "plain": "Words you say when you meet someone."
+  },
+  "management": {
+    "reading": "マネジメント",
+    "meaning": "管理・運営",
+    "pos": "名詞",
+    "plain": "Organizing work and people."
+  },
+  "progress": {
+    "reading": "プログレス",
+    "meaning": "進歩・進み具合",
+    "pos": "名詞",
+    "plain": "Moving forward or getting better."
+  },
+  "agreement": {
+    "reading": "アグリーメント",
+    "meaning": "合意",
+    "pos": "名詞",
+    "plain": "A decision that people accept together."
+  },
+  "labor": {
+    "reading": "レイバー",
+    "meaning": "労働",
+    "pos": "名詞",
+    "plain": "Work that people do."
+  },
+  "graduation": {
+    "reading": "グラデュエーション",
+    "meaning": "卒業",
+    "pos": "名詞",
+    "plain": "Finishing school."
+  },
+  "protection": {
+    "reading": "プロテクション",
+    "meaning": "保護",
+    "pos": "名詞",
+    "plain": "Keeping someone safe."
+  },
+  "risk": {
+    "reading": "リスク",
+    "meaning": "危険性",
+    "pos": "名詞",
+    "plain": "A chance that something bad may happen."
+  },
+  "respect": {
+    "reading": "リスペクト",
+    "meaning": "尊重",
+    "pos": "名詞・動詞",
+    "plain": "Treating someone and their choices as important."
+  },
+  "association": {
+    "reading": "アソシエーション",
+    "meaning": "協会・団体",
+    "pos": "名詞",
+    "plain": "A group of people with a shared purpose."
+  },
+  "panel": {
+    "reading": "パネル",
+    "meaning": "討論に参加する人々",
+    "pos": "名詞",
+    "plain": "A group of people who discuss a topic."
+  },
+  "discussion": {
+    "reading": "ディスカッション",
+    "meaning": "話し合い",
+    "pos": "名詞",
+    "plain": "Talking together about an idea."
+  },
+  "librarian": {
+    "reading": "ライブラリアン",
+    "meaning": "司書",
+    "pos": "名詞",
+    "plain": "A person who works in a library."
+  },
+  "library": {
+    "reading": "ライブラリー",
+    "meaning": "図書館",
+    "pos": "名詞",
+    "plain": "A place where people can read or borrow books."
+  },
+  "mystery": {
+    "reading": "ミステリー",
+    "meaning": "謎",
+    "pos": "名詞",
+    "plain": "Something you want to find an answer to."
+  },
+  "novel": {
+    "reading": "ノヴェル",
+    "meaning": "小説",
+    "pos": "名詞",
+    "plain": "A long story in a book."
+  },
+  "literary": {
+    "reading": "リテラリー",
+    "meaning": "文学の",
+    "pos": "形容詞",
+    "plain": "About books and writing."
+  },
+  "classification": {
+    "reading": "クラシフィケーション",
+    "meaning": "分類",
+    "pos": "名詞",
+    "plain": "Putting things into groups."
+  },
+  "decimal": {
+    "reading": "デシマル",
+    "meaning": "十進法の",
+    "pos": "形容詞",
+    "plain": "Using a system based on ten."
+  },
+  "shelf": {
+    "reading": "シェルフ",
+    "meaning": "棚",
+    "pos": "名詞",
+    "plain": "A flat place to put books or other things."
+  },
+  "subject": {
+    "reading": "サブジェクト",
+    "meaning": "主語（文法）・話題",
+    "pos": "名詞",
+    "plain": "Who or what a sentence is about, or a topic."
+  },
+  "connection": {
+    "reading": "コネクション",
+    "meaning": "つながり",
+    "pos": "名詞",
+    "plain": "A link between people or things."
+  },
+  "interest": {
+    "reading": "インタレスト",
+    "meaning": "関心",
+    "pos": "名詞",
+    "plain": "Something you want to know more about."
+  },
+  "childcare": {
+    "reading": "チャイルドケア",
+    "meaning": "保育",
+    "pos": "名詞",
+    "plain": "Taking care of children."
+  },
+  "translation": {
+    "reading": "トランスレーション",
+    "meaning": "翻訳",
+    "pos": "名詞",
+    "plain": "Changing words from one language to another."
+  },
+  "translator": {
+    "reading": "トランスレーター",
+    "meaning": "翻訳者",
+    "pos": "名詞",
+    "plain": "A person who changes text into another language."
+  },
+  "technical": {
+    "reading": "テクニカル",
+    "meaning": "専門的な",
+    "pos": "形容詞",
+    "plain": "About special knowledge or skills."
+  },
+  "publication": {
+    "reading": "パブリケーション",
+    "meaning": "公開・出版",
+    "pos": "名詞",
+    "plain": "Making something available for people to read."
+  },
+  "professional": {
+    "reading": "プロフェッショナル",
+    "meaning": "専門的な",
+    "pos": "形容詞",
+    "plain": "Done by someone with special training."
+  },
+  "accuracy": {
+    "reading": "アキュラシー",
+    "meaning": "正確さ",
+    "pos": "名詞",
+    "plain": "Being correct."
+  },
+  "grammar": {
+    "reading": "グラマー",
+    "meaning": "文法",
+    "pos": "名詞",
+    "plain": "Rules for making sentences."
+  },
+  "adjective": {
+    "reading": "アジェクティブ",
+    "meaning": "形容詞",
+    "pos": "名詞",
+    "plain": "A word that describes a person or thing."
+  },
+  "noun": {
+    "reading": "ナウン",
+    "meaning": "名詞",
+    "pos": "名詞",
+    "plain": "A word for a person, place or thing."
+  },
+  "verb": {
+    "reading": "ヴァーブ",
+    "meaning": "動詞",
+    "pos": "名詞",
+    "plain": "A word for an action or state."
+  }
+}

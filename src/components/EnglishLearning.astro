@@ -1,5 +1,9 @@
 ---
-import dictionary from '../data/yomitan-learning.json';
+import common from '../data/common-learning.json';
+import yomitan from '../data/yomitan-learning.json';
+const articleDictionaries = import.meta.glob('../data/article-learning/*.json', { eager: true, import: 'default' });
+const slug = Astro.url.pathname.split('/').filter(Boolean).pop() ?? '';
+const dictionary = { ...common, ...(slug === '261130-yomitan-youth-center' ? yomitan : {}), ...(articleDictionaries[`../data/article-learning/${slug}.json`] as Record<string, {reading:string;meaning:string;pos:string;plain:string}> ?? {}) };
 ---
 <section class="learning-tools" aria-label="English learning tools">
   <label><input id="learning-toggle" type="checkbox" /> English learning mode / 英語学習モード</label>
@@ -20,11 +24,12 @@ import dictionary from '../data/yomitan-learning.json';
   const help = document.getElementById('learning-help');
   const dialog = document.getElementById('learning-dialog');
   const article = document.querySelector('.article-body');
+  if (!article) { document.querySelector('.learning-tools')?.remove(); return; }
   const speak = document.getElementById('learning-speak');
   let current = '', previous = null;
   const lookup = word => {
     const w = word.toLowerCase();
-    return [w, w.replace(/ies$/, 'y'), w.replace(/s$/, ''), w.replace(/ed$/, ''), w.replace(/ing$/, '')].find(k => Object.prototype.hasOwnProperty.call(dictionary,k));
+    return [w, w.replace(/ies$/, 'y'), w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/ves$/, 'f'), w.replace(/ed$/, ''), w.replace(/ing$/, '')].find(k => Object.prototype.hasOwnProperty.call(dictionary,k));
   };
   function enable() {
     const walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);

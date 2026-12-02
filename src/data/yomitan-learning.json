@@ -1,0 +1,278 @@
+{
+  "counselor": {
+    "reading": "カウンセラー",
+    "meaning": "相談員",
+    "pos": "名詞",
+    "plain": "A person who listens and helps people with worries."
+  },
+  "community": {
+    "reading": "コミュニティ",
+    "meaning": "地域社会",
+    "pos": "名詞",
+    "plain": "People who live or work in the same area."
+  },
+  "support": {
+    "reading": "サポート",
+    "meaning": "支援、支える",
+    "pos": "名詞・動詞",
+    "plain": "Help someone or give help."
+  },
+  "seminar": {
+    "reading": "セミナー",
+    "meaning": "勉強会",
+    "pos": "名詞",
+    "plain": "A meeting where people learn together."
+  },
+  "education": {
+    "reading": "エジュケーション",
+    "meaning": "教育",
+    "pos": "名詞",
+    "plain": "Learning and teaching."
+  },
+  "youth": {
+    "reading": "ユース",
+    "meaning": "青少年",
+    "pos": "名詞",
+    "plain": "Young people."
+  },
+  "guidance": {
+    "reading": "ガイダンス",
+    "meaning": "指導、助言",
+    "pos": "名詞",
+    "plain": "Help with finding what to do."
+  },
+  "division": {
+    "reading": "ディヴィジョン",
+    "meaning": "部署",
+    "pos": "名詞",
+    "plain": "A part of an organization."
+  },
+  "difficulty": {
+    "reading": "ディフィカルティ",
+    "meaning": "困難",
+    "pos": "名詞",
+    "plain": "Something that is hard to do."
+  },
+  "staff": {
+    "reading": "スタッフ",
+    "meaning": "職員",
+    "pos": "名詞",
+    "plain": "People who work at a place."
+  },
+  "private": {
+    "reading": "プライヴェット",
+    "meaning": "個別の、非公開の",
+    "pos": "形容詞",
+    "plain": "Not open to everyone."
+  },
+  "specialist": {
+    "reading": "スペシャリスト",
+    "meaning": "専門家",
+    "pos": "名詞",
+    "plain": "A person with special knowledge."
+  },
+  "comfortable": {
+    "reading": "カムファタブル",
+    "meaning": "安心できる、快適な",
+    "pos": "形容詞",
+    "plain": "Feeling safe and at ease."
+  },
+  "activity": {
+    "reading": "アクティヴィティ",
+    "meaning": "活動",
+    "pos": "名詞",
+    "plain": "Something people do."
+  },
+  "traditional": {
+    "reading": "トラディショナル",
+    "meaning": "伝統的な",
+    "pos": "形容詞",
+    "plain": "Passed down over many years."
+  },
+  "culture": {
+    "reading": "カルチャー",
+    "meaning": "文化",
+    "pos": "名詞",
+    "plain": "The ways of life of a group of people."
+  },
+  "challenge": {
+    "reading": "チャレンジ",
+    "meaning": "挑戦",
+    "pos": "名詞",
+    "plain": "Something you try even when it is hard."
+  },
+  "permission": {
+    "reading": "パーミッション",
+    "meaning": "許可",
+    "pos": "名詞",
+    "plain": "Being allowed to do something."
+  },
+  "guardian": {
+    "reading": "ガーディアン",
+    "meaning": "保護者",
+    "pos": "名詞",
+    "plain": "A person responsible for a child."
+  },
+  "therapy": {
+    "reading": "セラピー",
+    "meaning": "療法",
+    "pos": "名詞",
+    "plain": "Care that helps people feel or get better."
+  },
+  "relationship": {
+    "reading": "リレイションシップ",
+    "meaning": "人間関係",
+    "pos": "名詞",
+    "plain": "The way people connect with each other."
+  },
+  "confidence": {
+    "reading": "コンフィデンス",
+    "meaning": "自信",
+    "pos": "名詞",
+    "plain": "Feeling that you can do something."
+  },
+  "confident": {
+    "reading": "コンフィデント",
+    "meaning": "自信がある",
+    "pos": "形容詞",
+    "plain": "Feeling that you can do something."
+  },
+  "pressure": {
+    "reading": "プレッシャー",
+    "meaning": "重圧",
+    "pos": "名詞",
+    "plain": "A feeling that you must do something."
+  },
+  "experience": {
+    "reading": "イクスピリエンス",
+    "meaning": "経験",
+    "pos": "名詞",
+    "plain": "Something you have done or learned."
+  },
+  "knowledge": {
+    "reading": "ナレッジ",
+    "meaning": "知識",
+    "pos": "名詞",
+    "plain": "Things you know."
+  },
+  "expert": {
+    "reading": "エキスパート",
+    "meaning": "専門家",
+    "pos": "名詞",
+    "plain": "Someone who knows a subject very well."
+  },
+  "juvenile": {
+    "reading": "ジューヴェナイル",
+    "meaning": "少年の",
+    "pos": "形容詞",
+    "plain": "About young people."
+  },
+  "classification": {
+    "reading": "クラシフィケーション",
+    "meaning": "鑑別、分類",
+    "pos": "名詞",
+    "plain": "Putting things into groups after study."
+  },
+  "justice": {
+    "reading": "ジャスティス",
+    "meaning": "司法、公正",
+    "pos": "名詞",
+    "plain": "The system of laws and fair treatment."
+  },
+  "trait": {
+    "reading": "トレイト",
+    "meaning": "特性",
+    "pos": "名詞",
+    "plain": "A feature of a person."
+  },
+  "negative": {
+    "reading": "ネガティヴ",
+    "meaning": "否定的な",
+    "pos": "形容詞",
+    "plain": "Not helpful or positive."
+  },
+  "prevent": {
+    "reading": "プリヴェント",
+    "meaning": "防ぐ",
+    "pos": "動詞",
+    "plain": "Stop something from happening."
+  },
+  "organize": {
+    "reading": "オーガナイズ",
+    "meaning": "企画する",
+    "pos": "動詞",
+    "plain": "Plan and arrange something."
+  },
+  "conversation": {
+    "reading": "カンヴァセイション",
+    "meaning": "会話",
+    "pos": "名詞",
+    "plain": "Talking with another person."
+  },
+  "trust": {
+    "reading": "トラスト",
+    "meaning": "信頼",
+    "pos": "名詞・動詞",
+    "plain": "Believe someone is safe and honest."
+  },
+  "council": {
+    "reading": "カウンシル",
+    "meaning": "協議会",
+    "pos": "名詞",
+    "plain": "A group that meets to make decisions."
+  },
+  "survey": {
+    "reading": "サーヴェイ",
+    "meaning": "アンケート調査",
+    "pos": "名詞",
+    "plain": "Questions used to learn people's views."
+  },
+  "bullying": {
+    "reading": "ブリング",
+    "meaning": "いじめ",
+    "pos": "名詞",
+    "plain": "Hurting or frightening someone repeatedly."
+  },
+  "protection": {
+    "reading": "プロテクション",
+    "meaning": "保護",
+    "pos": "名詞",
+    "plain": "Keeping someone safe."
+  },
+  "association": {
+    "reading": "アソシエイション",
+    "meaning": "団体",
+    "pos": "名詞",
+    "plain": "A group of people with a shared purpose."
+  },
+  "professional": {
+    "reading": "プロフェッショナル",
+    "meaning": "専門的な",
+    "pos": "形容詞",
+    "plain": "Done by people with special training."
+  },
+  "respect": {
+    "reading": "リスペクト",
+    "meaning": "尊重する",
+    "pos": "動詞",
+    "plain": "Treat someone as important."
+  },
+  "courage": {
+    "reading": "カレッジ",
+    "meaning": "勇気",
+    "pos": "名詞",
+    "plain": "Being able to face something difficult."
+  },
+  "yuntaku": {
+    "reading": "ユンタク",
+    "meaning": "おしゃべり",
+    "pos": "名詞",
+    "plain": "A friendly everyday chat in Okinawa."
+  },
+  "eisa": {
+    "reading": "エイサー",
+    "meaning": "沖縄の伝統芸能",
+    "pos": "名詞",
+    "plain": "Traditional Okinawan dance and drumming."
+  }
+}

@@ -1,0 +1,79 @@
+---
+import dictionary from '../data/yomitan-learning.json';
+---
+<section class="learning-tools" aria-label="English learning tools">
+  <label><input id="learning-toggle" type="checkbox" /> English learning mode / 英語学習モード</label>
+  <p id="learning-help" hidden>下線のある単語をタップすると意味と読み方が表示されます。未登録の単語は対象外です。</p>
+  <dialog id="learning-dialog" aria-labelledby="learning-word">
+    <h2 id="learning-word"></h2>
+    <p id="learning-reading"></p>
+    <p id="learning-meaning"></p>
+    <p id="learning-pos"></p>
+    <p id="learning-plain"></p>
+    <button type="button" id="learning-speak">🔊 発音を聞く</button>
+    <form method="dialog"><button>閉じる / Close</button></form>
+  </dialog>
+</section>
+<script define:vars={{ dictionary }}>
+  const toggle = document.getElementById('learning-toggle');
+  const help = document.getElementById('learning-help');
+  const dialog = document.getElementById('learning-dialog');
+  const article = document.querySelector('.article-body');
+  const speak = document.getElementById('learning-speak');
+  let current = '', previous = null;
+  const lookup = word => {
+    const w = word.toLowerCase();
+    return [w, w.replace(/ies$/, 'y'), w.replace(/s$/, ''), w.replace(/ed$/, ''), w.replace(/ing$/, '')].find(k => Object.prototype.hasOwnProperty.call(dictionary,k));
+  };
+  function enable() {
+    const walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while(walker.nextNode()) {
+      const n = walker.currentNode;
+      if (!n.parentElement.closest('a,button,script,style,code,pre,dialog')) nodes.push(n);
+    }
+    for(const n of nodes) {
+      const frag = document.createDocumentFragment();
+      let last = 0, changed = false;
+      for(const m of n.data.matchAll(/[A-Za-z]+/g)) {
+        const key = lookup(m[0]);
+        if(!key) continue;
+        frag.append(document.createTextNode(n.data.slice(last,m.index)));
+        const b = document.createElement('button');
+        b.type='button'; b.className='learning-word'; b.dataset.key=key; b.textContent=m[0];
+        frag.append(b); last=m.index+m[0].length; changed=true;
+      }
+      if(changed){frag.append(document.createTextNode(n.data.slice(last))); n.replaceWith(frag);}
+    }
+  }
+  if(article && toggle && dialog) {
+    toggle.addEventListener('change', () => {
+      help.hidden=!toggle.checked;
+      if(toggle.checked) enable();
+      else { article.querySelectorAll('.learning-word').forEach(b=>b.replaceWith(document.createTextNode(b.textContent))); article.normalize(); }
+    });
+    article.addEventListener('click', e=>{
+      const b=e.target.closest('.learning-word'); if(!b || !toggle.checked) return;
+      const d=dictionary[b.dataset.key]; current=b.textContent; previous=b;
+      document.getElementById('learning-word').textContent=current;
+      document.getElementById('learning-reading').textContent='読み方（目安）：'+d.reading+' ／ 原形・見出し語：'+b.dataset.key;
+      document.getElementById('learning-meaning').textContent='意味：'+d.meaning;
+      document.getElementById('learning-pos').textContent='品詞：'+d.pos;
+      document.getElementById('learning-plain').textContent=d.plain;
+      if(!dialog.open) dialog.showModal();
+    });
+    speak.disabled=!('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window);
+    speak.addEventListener('click',()=>{if(speak.disabled)return; window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(current);u.lang='en-US';u.rate=.85;window.speechSynthesis.speak(u);});
+    dialog.addEventListener('close',()=>{if('speechSynthesis' in window)window.speechSynthesis.cancel();previous?.focus();});
+  }
+</script>
+<style is:global>
+.learning-tools { margin: 1rem 0; padding: .75rem 0; border-block: 1px solid currentColor; font-size: .9rem; }
+.learning-tools label { cursor: pointer; }
+.learning-tools input { margin-right: .4rem; }
+.learning-word { display:inline; padding:0; border:0; background:none; color:inherit; font:inherit; text-decoration:underline dotted; text-underline-offset:3px; cursor:pointer; }
+.learning-word:focus-visible { outline:2px solid currentColor; }
+#learning-dialog { width:min(90vw, 28rem); max-height:85vh; overflow:auto; padding:1.25rem; border:1px solid #aaa; border-radius:8px; background:Canvas; color:CanvasText; }
+#learning-dialog::backdrop { background:rgba(0,0,0,.4); }
+#learning-dialog button { margin:.5rem 0; padding:.5rem .75rem; cursor:pointer; }
+</style>

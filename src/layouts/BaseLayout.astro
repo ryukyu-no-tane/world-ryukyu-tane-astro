@@ -70,26 +70,27 @@ const structuredData = article ? {
   <link rel="alternate" hreflang="en" href={enUrl} />
   <link rel="alternate" hreflang="x-default" href={jpUrl} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&amp;family=Noto+Serif+JP:wght@500;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles/global.css" />
 </head>
 <body>
-  <header>
-    <div class="header-inner">
-      <a href={isEnglish ? '/en/' : '/ja/'} class="site-title">
-        <span class="logo-main">琉球のタネ</span>
-        <span class="logo-sub">Ryukyu no Tane</span>
-      </a>
-      <nav class="lang-nav">
-        <a href={jpHref}>JP</a>
-        <a href={enHref}>EN</a>
+  <header class="journal-header">
+    <div class="edition-line">
+      <span>OKINAWA · JAPAN</span>
+      <nav class="lang-nav" aria-label={isEnglish?'Language':'言語'}>
+        <a href={jpHref} lang="ja" aria-current={!isEnglish?'page':undefined}>日本語</a>
+        <a href={enHref} lang="en" aria-current={isEnglish?'page':undefined}>English</a>
       </nav>
     </div>
-    <nav class="series-nav">
-      <a href={isEnglish ? '/en/' : '/ja/'}>
-        {isEnglish ? '📰 Latest News' : '📰 最新記事'}
-      </a>
-      {!isEnglish && <a href="/ja/series-f/2026-06-25-sata-andagi/">🎙 沖縄の記憶</a>}
+    <a href={isEnglish?'/en/':'/ja/'} class="site-title">
+      <span class="logo-main">{isEnglish?'Ryukyu no Tane':'琉球のタネ'}</span>
+      <span class="logo-sub">WORLD2</span>
+    </a>
+    <nav class="series-nav" aria-label={isEnglish?'Sections':'記事一覧'}>
+      <a href={isEnglish?'/en/':'/ja/'}>{isEnglish?'Home':'ホーム'}</a>
+      <a href={(isEnglish?'/en/':'/ja/')+'#latest'}>{isEnglish?'Latest stories':'最新記事'}</a>
+      <a href={(isEnglish?'/en/':'/ja/')+'#culture'}>{isEnglish?'History & culture':'歴史と文化'}</a>
+      {!isEnglish && <a href="/ja/#memories">沖縄の記憶</a>}
     </nav>
   </header>
 

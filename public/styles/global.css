@@ -117,8 +117,8 @@ blockquote {
 /* WORLD2 magazine and accessible image viewer */
 body:not([data-theme]) { --bg:#fbf7ef; --text:#23313c; --header-bg:#23384d; --link:#23384d; --border:#ddd6c8; }
 .magazine-main { max-width:1100px; }
-.image-thumbnail { display:block; width:min(100%,280px); margin:1.3rem auto; border:1px solid var(--border); background:var(--bg); color:var(--text); border-radius:8px; cursor:zoom-in; padding:.35rem; font:inherit; }
-.image-thumbnail-flyer { width:min(100%,220px); }
+.image-thumbnail { display:block; width:min(100%,180px); margin:1.3rem auto; border:1px solid var(--border); background:var(--bg); color:var(--text); border-radius:8px; cursor:zoom-in; padding:.35rem; font:inherit; }
+.image-thumbnail-flyer { width:min(100%,140px); }
 .article-body .image-thumbnail img { width:100%; height:auto; margin:0; border-radius:5px; }
 .image-thumbnail-hint { display:block; padding:.35rem; font-size:.8rem; text-align:center; }
 .image-thumbnail:focus-visible { outline:3px solid #a53b2d; outline-offset:3px; }
@@ -130,3 +130,23 @@ body:not([data-theme]) { --bg:#fbf7ef; --text:#23313c; --header-bg:#23384d; --li
 #article-image-dialog a { color:#fff; font-size:.85rem; }
 body:has(#article-image-dialog[open]) { overflow:hidden; }
 @media(max-width:600px){header{padding:1rem}.header-inner{gap:.5rem}.logo-sub{display:block;margin:0}.lang-nav{white-space:nowrap}main{padding:0 1rem;margin:1.2rem auto}.ui-controls{bottom:1rem;right:1rem}}
+
+/* International journal edition: editorial typography, restrained photography. */
+body[data-theme='default'],body:not([data-theme]) { --bg:#fdfcf9; --text:#242424; --header-bg:#2b3035; --link:#292f35; --border:#dcd8d0; }
+.journal-header { background:var(--bg); color:var(--text); max-width:1100px; margin:0 auto; padding:1rem 1.5rem 0; }
+.edition-line { display:flex; justify-content:space-between; align-items:center; gap:.5rem; font-size:.7rem; letter-spacing:.1em; border-bottom:1px solid var(--border); padding-bottom:.5rem; }
+.journal-header .lang-nav a { color:var(--text); opacity:1; margin-left:.8rem; letter-spacing:0; }
+.journal-header .lang-nav a[aria-current='page'] { font-weight:700; text-decoration:underline; text-underline-offset:.2em; }
+.journal-header .site-title { color:var(--text); display:block; text-align:center; padding:.9rem 0 .8rem; }
+.journal-header .logo-main { font-family:Georgia,'Noto Serif JP','Yu Mincho',serif; font-size:clamp(1.8rem,5vw,2.8rem); line-height:1.35; letter-spacing:.04em; }
+.journal-header .logo-sub { display:block; font-family:Georgia,serif; font-size:.82rem; letter-spacing:.25em; margin:.15rem 0 0; opacity:1; }
+.journal-header .series-nav { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem 1.5rem; border-top:2px solid var(--text); border-bottom:1px solid var(--border); padding:.55rem 0; margin:0; }
+.journal-header .series-nav a { color:var(--text); margin:0; font-size:.83rem; }
+.magazine-main { max-width:1040px; }
+h1,h2 { font-family:Georgia,'Noto Serif JP','Yu Mincho',serif; }
+.article-body img { max-width:180px; border-radius:0; }
+.article-body img[src*='thank-you-flyer'] { max-width:140px; }
+.image-thumbnail { border:0; padding:0; border-radius:0; background:transparent; }
+.article-body .image-thumbnail img { border-radius:0; }
+.image-thumbnail-hint { font-size:.75rem; opacity:.85; text-decoration:underline; text-underline-offset:.2em; }
+@media(max-width:600px){.journal-header{padding:.75rem 1rem 0}.edition-line{font-size:.65rem}.journal-header .series-nav{gap:.4rem 1rem}}

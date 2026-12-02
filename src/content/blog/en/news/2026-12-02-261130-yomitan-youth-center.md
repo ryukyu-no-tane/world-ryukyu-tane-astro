@@ -3,326 +3,402 @@ title: "Supporting Every Small Step: Inside Yomitan’s Youth Support Center"
 date: 2026-12-02
 event_date: 2026-11-30
 status: published
+lang: en
+translation_method: machine_translation_plain_english
+translation_style: "Plain English with six everyday verbs at its core (CEFR A2-B1 target)"
+translation_generator: "OpenAI ChatGPT"
+human_translator: false
+human_review: false
+initial_translation_commit: 800297d84a337316c82be8673bbd00bbf870ed72
 category: Community and education
 tags: [Yomitan, Youth Support Center, KCS, Community education, Okinawa Renaissance]
+source_url: https://world2.ryukyu-tane.com/ja/news/261130-yomitan-youth-center/
+translated_at: 2026-12-02
+translation_updated_at: 2026-12-02
 source: English edition of the WORLD2 Japanese field report, based on presentations and participant feedback at the third KCS parenting seminar
 ---
 
 # Supporting Every Small Step: Inside Yomitan’s Youth Support Center
 
-### How one Okinawan village is nurturing an approach to education that puts children first
+### How a village in Okinawa helps children learn and grow
 
-![Nine photographs from the third KCS parenting seminar](/images/articles/2026/2026-11-30-kcs/event-photo.jpg)
+> **About this article**  
+> This is an AI-made Plain English version of the [Japanese article](/ja/news/261130-yomitan-youth-center/). It is for young readers and people who are learning English, too.
 
-*The seminar at Kina Community Center, November 30, 2026.*
+![Nine photos from the third KCS parenting seminar](/images/articles/2026/2026-11-30-kcs/event-photo.jpg)
 
-On an evening at the end of November, people who care about the children of their community gathered at Kina Community Center in Yomitan Village, Okinawa, Japan.
+*The meeting at Kina Community Center on November 30, 2026.*
 
-The third KCS parenting seminar was held on November 30, 2026, in partnership with the Yomitan Village Youth Support Center.
+It was an evening at the end of November. People came to Kina Community Center in Yomitan Village, Okinawa, Japan.
 
-It offered a valuable opportunity to hear directly from the center's staff about their work, their counseling activities in local elementary and junior high schools, and the social environment in which children are growing up.
+They all cared about the children in their community.
 
-This is a side of educational support that many of us rarely have the opportunity to see.
+On November 30, 2026, KCS (Kina Career Education School) and the Yomitan Village Youth Support Center held the third KCS parenting seminar together.
 
-We encountered people who value each child's small steps and continually explore ways to support them.
+We had a chance to hear from the people who work at the center. They told us about their work with children, their visits to schools, and the world in which children grow up today.
 
-We would like to share their work with readers in Okinawa and with everyone around the world who cares about children's growth.
+We do not often get to see this side of education.
 
-## 1. Forty-four years of service: What is the Youth Support Center?
+We learned about people who care about each child's small steps. Every day, they look for better ways to help children.
 
-According to the presentation, the Yomitan Village Youth Support Center began approximately 44 years ago with two counselors, initially addressing juvenile delinquency.
+We would like to share their work with people in Okinawa and around the world.
 
-Today, it operates within the School Guidance Division of the Yomitan Village Board of Education and has two major responsibilities: supporting children experiencing difficulty attending school, and promoting healthy youth development.
+## 1. Forty-four years of work: What is the Youth Support Center?
 
-The presenters described the center's role in three ways:
+The staff told us that the center started about 44 years ago with two counselors. A counselor is a person who listens and helps people with their worries.
+
+At first, the center helped young people who got into trouble with the law.
+
+Today, the center is part of the School Guidance Division of the Yomitan Village Board of Education. This local education office works with schools in the village.
+
+The center has two main jobs.
+
+- Help children who have difficulty going to school.
+- Help young people grow up in a safe and healthy way.
+
+The staff gave us three ways to understand their work:
 
 - A bridge between home and school
-- A safe place to belong
-- A hub for community collaboration
+- A safe place to spend time
+- A place that brings people in the community together
 
-The center listens to children's concerns and supports their development by connecting families, schools and relevant organizations.
+The center listens to children. It also helps families, schools and other groups work together.
 
-Many people may have heard of the Youth Support Center without knowing exactly what happens there. The seminar gave us a glimpse into its everyday work.
+Many people may know the name of the center. But they may not know what the staff do each day.
+
+At this meeting, we got a closer look at their work.
 
 ## 2. A place where children can be themselves
 
-In October 2025, the center moved to a new facility.
+In October 2025, the center moved to a new building.
 
-We were told that children’s artwork and greenery welcome visitors as they enter. Inside are desks for studying and group activities, a private counseling room, and a relaxation area with sofas and mats.
+The staff told us that children’s artwork and plants welcome people at the door.
 
-Two full-time counselors work from Monday to Friday, with professional counseling also available every Wednesday.
+The center has desks for study and group activities. It has a private room where children can talk to a counselor. It also has sofas and mats where children can rest.
 
-### Turning a desk to suit a child
+Two full-time counselors work from Monday to Friday. Every Wednesday, children can also get help from a counseling specialist.
 
-One particularly memorable detail concerned the arrangement of desks.
+### Changing the position of a desk
 
-Some children want to concentrate on their own. Others find nearby voices and movement distracting. Some are not yet comfortable sitting face to face with another person.
+One story about desks stayed in our minds.
 
-Staff experiment with the placement and orientation of desks so that each child can study comfortably.
+Some children want to study alone. Others find it hard to study when people nearby talk or move. Some children are not yet comfortable sitting face to face with another person.
 
-A child may study facing a wall or spend time with others around a large table. As they become more comfortable, some children gradually find themselves able to study face to face.
+The staff try different ways of placing the desks. They want each child to feel safe and able to study.
 
-Rather than making children adapt to their surroundings, the staff adapt the surroundings to the children.
+A child may have a desk that faces a wall. At another time, the child may sit with others at a big table.
 
-That simple adjustment speaks of the care with which they approach their work.
+As children feel more comfortable, some can sit face to face with other people.
+
+The staff do not make children fit the room. They change the room to meet each child's needs.
+
+This small idea shows how much care they give to each child.
 
 ### It is all right to rest
 
-The center also provides a place where children can rest on sofas or mats, or read a book.
+Children can rest on sofas or mats. They can also read books.
 
-Children cannot always be ready to participate. There may be days when they feel unsettled or need some distance from other people.
+Not every child feels ready to take part in activities every day. Some days, a child may feel worried. On other days, a child may need time away from other people.
 
-Instead of pressing them to take part, the staff provide an environment where they can remain until they feel ready.
+The staff do not make children join an activity before they are ready. They give children a place to feel better.
 
-When they feel able to do so, they can return to studying or playing.
+When children feel ready, they can go back to study or play.
 
-Rest is valued just as much as learning.
+Rest is just as important as learning.
 
-## 3. Learning through play and personal interests
+## 3. Children can learn through play and the things they love
 
-Alongside academic study, the center offers activities such as crafts, calligraphy and card games.
+The children do more than schoolwork at the center. They can make things, practice Japanese writing with a brush, and play card games.
 
 ### Making a drum with a child who loves Eisa
 
-Eisa is a traditional Okinawan performing art involving dance and drumming.
+Eisa is a traditional Okinawan art with dance and drums.
 
-The presenters described how staff made a large drum together with a child who loved Eisa.
+The staff told us about making a big drum with a child who loved Eisa.
 
-There is joy in creating something connected to one's interests, and pleasure in hearing the sound of something one has made.
+The child had the joy of making something they loved. Then the child could play the drum and hear its sound.
 
-The experience involves not only making an object, but also encountering local culture and accomplishing something together.
+It was a chance to learn how to make things. It was also a chance to learn about Okinawan culture and work with another person.
 
-Culture does not exist only in traditional festivals. It also lives in children's everyday learning, through the things they love.
+Local culture is not only part of festivals. It can also be part of children's everyday learning.
 
-### Learning social skills through card games
+### Learning how to get along through card games
 
-During breaks, children invite one another to play UNO and other card games.
+During breaks, children ask each other to play UNO and other card games.
 
-They sometimes disagree about the rules, but we heard that they discuss these differences and continue playing together.
+Sometimes they have different ideas about the rules. The staff told us that the children talk about these differences and keep playing.
 
-Playing cards with staff can also provide opportunities to practice expressing feelings.
+Children also play cards with the staff. This can give them a chance to practice talking about their feelings.
 
-Through play, children interact with others, discover different perspectives and learn to communicate their own feelings.
+Through play, children get to know other people. They learn how others think. They learn to share their own feelings.
 
-Such ordinary experiences offer many opportunities to learn.
+There are many ways to learn in everyday life.
 
-## 4. Reconnecting with school through the school lunch challenge
+## 4. The school lunch challenge: A small step back to school
 
-The center provides a place for children to spend time while also helping them maintain or rebuild their connection with school.
+The center gives children a place to spend time. It also helps them stay in touch with their schools.
 
-One initiative is known as the school lunch challenge.
+One example is the school lunch challenge.
 
-Rather than expecting a child to spend an entire day at school immediately, it begins with an activity the child feels able to attempt, such as joining school lunch.
+Children do not have to start by spending a whole day at school. They can begin with something they feel ready to do, such as having lunch at school.
 
-Staff may coordinate school attendance and participation in school events with school social workers, classroom teachers and other school personnel.
+The staff work with teachers and school social workers. Social workers help connect children and families with the support they need.
 
-When children express a wish to visit school, staff listen, contact the school and help prepare a welcoming environment.
+Together, they can make plans for school visits and school events.
 
-Behind that single step lies cooperation among several adults.
+When a child wants to go to school, the staff listen. They contact the school and help it get ready to welcome the child.
 
-Whether or not a child attended school on a particular day does not tell the whole story. We learned about the accumulated support that makes such steps possible.
+Many adults work together to help make that small step possible.
 
-### A new initiative involving animals
+Did the child go to school today? That answer alone does not tell the whole story.
 
-The presenters also explained that pet therapy had been introduced during the current school year, with parental consent.
+We learned about all the small acts of support behind each step.
 
-Children have opportunities to interact with a dog on Monday, Wednesday and Friday mornings.
+### Spending time with a dog
 
-For some, the dog's presence has reportedly made time at the center more enjoyable and encouraged participation in activities.
+The staff told us about a new activity that started this school year. It is called pet therapy.
 
-The initiative illustrates how support can extend beyond conversation to include contact with animals and a reassuring environment.
+With permission from parents or guardians, children can spend time with a dog on Monday, Wednesday and Friday mornings.
 
-## 5. Reaching seven schools across the village
+The staff said that some children enjoy coming to the center more because of the dog. Some also want to take part in more activities.
 
-The center's work is not confined to its own building.
+Talking is not the only way to help children. Time with animals and a safe place can help, too.
 
-Counselors visit two junior high schools and five elementary schools in Yomitan, supporting children within their school environments.
+## 5. Giving support at seven schools in Yomitan
 
-At the seminar, counselors described their work in the schools they serve.
+The staff do not only work inside the center.
 
-### Furugen Junior High School: Listening to adolescent concerns
+Counselors go to two junior high schools and five elementary schools in the village. They help children at school.
 
-As children enter adolescence, concerns about friendships, school clubs, future educational choices, entrance examinations and family life become increasingly varied.
+At the meeting, we heard about the work at each school.
 
-At Furugen Junior High School, counselors coordinate with classroom teachers, grade-level staff and educational counseling personnel to arrange opportunities for consultation.
+### Furugen Junior High School: Listening to young people's worries
 
-Besides listening, they sometimes help students review academic material when needed.
+Young people may have many kinds of worries. They may worry about friends, school clubs, exams, their future or life at home.
 
-The presenters also identified a challenge: children may have to wait between asking for help and receiving counseling, during which their feelings may change.
+At Furugen Junior High School, counselors work with teachers and other school staff. Together, they make time to talk with students.
 
-How can schools respond when children are ready to ask for support? It is an important question for those designing support systems.
+They listen to students. When students need help with schoolwork, counselors may help them study, too.
 
-### Yomitan Junior High School: Going beyond the counseling room
+Sometimes students have to wait after asking to see a counselor. Their feelings may change while they wait.
 
-Students who find it difficult to enter classrooms or face other concerns receive support through conversation, academic assistance and relationship-building through play.
+How can adults give children help when the children are ready to ask for it?
 
-Counselors also walk around the school and reach out to children rather than simply waiting in the counseling room.
+This is an important question for schools.
 
-Some students find it difficult to approach a counselor themselves. Meeting them in everyday settings and building a relationship through repeated conversations can therefore be meaningful.
+### Yomitan Junior High School: Going out to meet children
 
-Support is coordinated with teachers across both the school and the Youth Support Center.
+Some students find it hard to enter their classrooms. Others have different worries.
 
-### Kina Elementary School: Beginning with everyday care
+The counselors talk with students, help them study, and play games with them. These activities help them get to know each other.
 
-At Kina Elementary School, counselors greet children who feel anxious upon arrival, spend time with them in the counseling room and walk around the school to check on their well-being.
+Counselors do not only wait in the counseling room. They also walk around the school and talk to students.
 
-A child's feelings and needs may vary from day to day.
+It can be hard for some students to go to a counseling room on their own.
 
-On some days they can enter a classroom immediately. On others, they may need time with a trusted person before doing so.
+Meeting children during the school day can help them get to know and trust the counselors.
 
-Responding to the child's condition at that moment is part of everyday support.
+Teachers and the Youth Support Center work together to give children help in both places.
 
-### Yomitan and Tokeshi elementary schools: Three roles of the counseling room
+### Kina Elementary School: Helping children each day
 
-The presenters described three roles of the counseling rooms at these schools.
+Some children feel worried when they arrive at school.
 
-First, they are safe places to spend time. Children can take a break from classroom noise or pressure and settle themselves through origami, crafts, drawing or board games.
+The counselors greet them, spend time with them in the counseling room, and walk around the school to see how children are doing.
 
-Second, they are places for learning. Children can work on assignments provided by classroom teachers or study material suited to their level of understanding. The presenters described cases in which individualized learning improved understanding and helped build confidence.
+A child may feel different from one day to the next.
 
-Third, they are places where someone will listen. Time spent talking about interests and strengths is valued as well.
+On some days, children can go straight into their classroom. On other days, they may need to spend time with someone first.
 
-### Furugen and Furugen Minami elementary schools: Connecting through shared experiences
+The staff try to meet each child's needs on that day.
 
-At these schools, counselors described building relationships through conversation, play, school lunch, gardening and physical activity.
+### Yomitan and Tokeshi elementary schools: Three roles of a counseling room
 
-Children and adults go to the garden together, grow crops, exercise, and visit locations in advance of school events.
+We learned about three ways the counseling rooms help children.
 
-These varied experiences help build relationships beyond classroom learning.
+First, they give children a safe place to spend time.
 
-The presenters also discussed challenges, including finding suitable counseling spaces, communicating with parents and supporting children after long school holidays.
+Some children need a break from the noise or pressure of the classroom. They can make paper shapes, draw pictures, make things or play board games.
 
-Sustaining this work requires more than the efforts of individual counselors. It also requires consideration of adequate space, staffing and arrangements for cooperation.
+Second, they give children a place to study.
 
-## 6. What happens when adults learn from children?
+Children can do work from their teachers. They can also study things that fit their level of understanding.
 
-One counselor described everyday conversations with children.
+The counselors told us about children who came to understand their lessons better through one-to-one study. This also helped them feel more confident.
 
-When the subject turns to a favorite game or film, children often speak with enthusiasm.
+Third, the rooms give children a place where someone will listen to them.
 
-Adults cannot know every game or movie. In those moments, the counselor asks the child to explain.
+Children have time to talk about what they like and what they are good at.
 
-Children then have an opportunity to share what they know with pride. The counselor sometimes finds time to watch films recommended by the children.
+### Furugen and Furugen Minami elementary schools: Learning through shared experiences
 
-Adults enter, if only briefly, the worlds that interest children.
+At these schools, children and counselors get to know each other through different activities.
 
-The roles of teacher and learner can change places.
+They talk, play, have school lunch, work in a garden and exercise.
 
-In those moments, children are not simply recipients of support. They are people capable of sharing knowledge and experience with others.
+They can also visit places before school events, so they know what to expect.
 
-## 7. Understanding the difficulties behind children's behavior
+Children can learn and build relationships outside the classroom, too.
 
-The seminar also covered the center's second major responsibility: healthy youth development.
+The counselors also told us about some problems. They need places where children can talk in private. It can be hard to get in touch with parents. Children may need extra help after long school holidays.
 
-The presenters described a learning session involving professionals from a juvenile classification home, a Japanese institution involved in assessing young people within the juvenile justice system.
+We should not expect individual counselors to do all this work alone.
 
-A child's individual characteristics do not in themselves cause delinquency.
+They also need enough space, enough staff, and good ways to work with other people.
 
-However, the presenters explained that repeated negative responses to a child's difficulties may contribute to a negative self-image and lead to further problems.
+## 6. Adults can learn from children, too
 
-When a child acts in a troubling way, we can look beyond the behavior itself and ask what difficulties might lie behind it.
+One counselor told us about talking with children each day.
 
-What feelings has the child been unable to express? What circumstances have made it difficult to seek help?
+Children often enjoy talking about their favorite games or movies.
 
-Blaming a person alone does not change the environment or relationships that contribute to a problem.
+Adults do not know every game or movie. So the counselor asks children to explain them.
 
-How might we create conditions in which children feel safe expressing themselves? This may be an important part of preventive support.
+Children can then share what they know and feel proud of it.
 
-### Five foundations for supporting children
+Sometimes the counselor takes time to watch a movie that a child has suggested.
 
-The presentation identified five areas of support:
+Adults can take a small step into a world that children enjoy.
 
-1. Support for daily living
-2. Academic learning
-3. Development of social skills
-4. Encouragement of motivation to learn
-5. Support for family relationships
+Sometimes the child becomes the teacher. The adult becomes the learner.
 
-This approach considers not only academic attainment but also everyday life, relationships, motivation and the family environment.
+Children do not just get help. They have knowledge and experiences that they can share with other people.
 
-Supporting children's growth means looking at their lives as a whole, rather than separating education from social welfare.
+## 7. Looking at the problems behind children's actions
 
-## 8. How everyday conversation helps protect children
+We also learned about the center's work to help young people grow up in a safe and healthy way.
 
-The seminar also included a report on professional development organized by the Board of Education.
+The center had a learning session with experts from a juvenile classification home. In Japan, this is a place where experts study the needs of young people in the youth justice system.
 
-After reviewing feedback from approximately 300 participating school staff members, four themes reportedly emerged:
+The speakers explained that a child's personal traits do not, by themselves, cause trouble with the law.
 
-- Value everyday conversation.
+But children may face negative reactions again and again when they have difficulties. They may start to think badly of themselves. This can lead to other problems.
+
+When a child does something that causes concern, we need to look beyond the action itself.
+
+What problems does the child have? What feelings has the child not been able to share? Why has it been hard to ask for help?
+
+Blaming a person does not change the situation or the relationships that may be part of the problem.
+
+How can we give children a place where they feel safe talking about their feelings?
+
+This may help us prevent problems before they grow.
+
+### Five ways to support children
+
+The staff gave us five important areas of support:
+
+1. Help with daily life
+2. Help with schoolwork
+3. Help with getting along with other people
+4. Help children find a wish to learn
+5. Help with family relationships
+
+We need to think about more than schoolwork. We also need to look at children's daily lives, relationships, wish to learn, and life at home.
+
+To help children grow, we need to look at their whole lives. Education and social support need to work together.
+
+## 8. Everyday yuntaku can help keep children safe
+
+We also heard about a training event for school staff. The local Board of Education organized it.
+
+The organizers looked at the thoughts of about 300 school staff members who took part.
+
+They found four important ideas:
+
+- Give time to everyday conversation.
 - Listen to children without judging them.
-- Recognize calls for help behind their behavior.
-- Do not let school become a place where children feel cornered.
+- Look for signs that a child needs help.
+- Make sure school is not a place where children feel trapped.
 
-In Okinawa, the word *yuntaku* refers to chatting or sharing conversation.
+In Okinawa, people use the word *yuntaku* for friendly, everyday conversation.
 
-Exchanging ordinary remarks. Learning what someone enjoys. Building a relationship in which they feel comfortable speaking.
+Talk about small things. Get to know what other people like. Make it easy for them to talk to you.
 
-Trust that allows children to ask for help in difficult moments cannot be built overnight.
+It takes time to build trust. Children need people they feel safe asking for help when they have problems.
 
-Everyday *yuntaku* may therefore play an important part in protecting children.
+Everyday *yuntaku* can help build that kind of relationship.
 
-## 9. Supporting children in the smartphone era
+## 9. How can we help children in the age of smartphones?
 
-A staff member from the Lifelong Learning Division also introduced the activities of Yomitan's council for healthy youth development.
+A staff member from the village's Lifelong Learning Division spoke at the meeting, too. This office supports learning in the community.
 
-On October 15, 2026, the council held a seminar examining children and smartphones under a title warning against the assumption that one's own child is safe from problems.
+We learned about a village council that works to help young people grow up safely.
 
-Instead of immediately deciding on one answer, the event sought to understand children's circumstances, think together as a community and consider what actions could follow.
+On October 15, 2026, the council had a meeting about children and smartphones.
 
-### Listening to children themselves
+The title warned adults not to think, "My child will be fine."
 
-Before the seminar, students at Yomitan and Furugen junior high schools were invited to share their views on smartphones.
+The goal was not to get one quick answer. People wanted to learn about children's lives, think together and find ways to take action.
 
-They considered not only their convenience but also reduced family conversation, contact with strangers, online bullying, social comparison and difficulties managing time.
+### Listening to children
 
-Some reportedly expressed concern that excessive reliance on AI might reduce opportunities to think independently.
+Before that meeting, students at Yomitan and Furugen junior high schools had a chance to share their ideas about smartphones.
 
-Students also suggested solutions of their own: organizing learning opportunities through student councils, collecting more opinions through surveys, and making videos that communicate effectively with their peers.
+They talked about the good things smartphones give them. They also talked about problems:
 
-Some asked adults to help them limit screen time because doing so on their own was difficult.
+- Less time to talk with family
+- Contact with people they do not know
+- Bullying online
+- Comparing themselves with others
+- Difficulty managing their time
 
-Children are not simply people to be protected. They can reflect on their own lives, identify challenges and propose ways to address them.
+Some students also said that using AI too much may give them less time to think for themselves.
 
-In an age of rapid technological change, adults may need to learn from children as well as teach them.
+The students gave ideas for dealing with these problems.
 
-### Relationships beyond adults' view
+Student councils could make time to learn about them. Students could use surveys to get more ideas. They could make videos that other young people would want to watch.
 
-The seminar also included reports from the police and Youth Support Center on challenges involving relationships formed through social media.
+Some said they found it hard to limit their own screen time. They asked adults for help.
 
-Smartphones allow people to connect regardless of time or place. At the same time, children can find it difficult to refuse requests or become involved in situations they do not want.
+Children do not just need protection. They can think about their own lives, find problems and give ideas for solving them.
 
-Alongside measures to manage device use, there is a need to build relationships in which children feel safe asking for help.
+Digital technology changes fast. Adults need to learn from children as well as teach them.
 
-This was presented as a shared challenge for families, schools, parent-teacher associations, neighborhood associations and relevant organizations.
+### Relationships that adults may not see
 
-## 10. What can community members do?
+The police and the Youth Support Center also spoke at the October meeting.
 
-After hearing from the center's staff, participants introduced themselves, shared reflections and asked questions.
+They talked about problems in relationships on social media.
 
-At the end, they wrote on sticky notes about what they could do to help shape a kinder community.
+Smartphones let children get in touch with many people at any time and from many places.
 
-Among their responses were:
+Sometimes it is hard for children to say no. They may get drawn into things they do not want to do.
 
-> Smile and greet people.
+Rules about smartphone use can help. But children also need people they can talk to safely when they have a problem.
 
-> Take the initiative to say hello to everyone.
+Families, schools, parent-teacher associations (PTAs), neighborhood groups and other organizations need to think about this together.
 
-Others expressed a wish to watch over children with care and listen to them, or to help more people learn about the center and make it easier to seek support.
+## 10. What can people in the community do?
 
-Participants also suggested practical activities, including parent-and-child cooking classes, exhibitions of children's work in libraries, and gatherings for people of all ages.
+After listening to the center's staff, people at the KCS meeting introduced themselves. They shared their thoughts and asked questions.
 
-These are suggestions, not confirmed plans.
+At the end, they wrote on sticky notes about what they could do to make a kinder community.
 
-Yet by bringing together the experiences and abilities of local residents, a different kind of environment for raising children may emerge.
+Here are two of their ideas:
 
-Professional support is the responsibility of qualified practitioners and relevant organizations.
+> Smile and say hello.
 
-Community members can nurture relationships through everyday greetings, looking out for one another, cultural activities and opportunities to meet.
+> Be the first to say hello to everyone.
 
-We hope for a community where different roles are respected and people can complement one another.
+Some people wanted to look after children with care and listen to them.
 
-![Original Japanese thank-you flyer and announcement of the next KCS parenting seminar](/images/articles/2026/2026-11-30-kcs/thank-you-flyer.jpg)
+Others wanted more people to know about the Youth Support Center. They hoped it would become easier for people to ask for help.
 
-*The original Japanese flyer thanks participants and announces the next parenting seminar on Monday, January 25, 2027, with a guest speaker on pep talk, a form of encouraging communication.*
+People also gave ideas for activities: cooking classes for parents and children, displays of children's work at libraries, and events where people of all ages can meet.
 
-*English edition of the [Japanese field report](/ja/news/261130-yomitan-youth-center/). The report is based on presentations and participant feedback from the November 30 seminar; descriptions of services and reported experiences reflect what was shared at that event.*
+These are ideas, not plans that have already been decided.
+
+But local people have many kinds of experience and skills. By sharing them, they may be able to make a better place for children to grow up.
+
+People with special training and the organizations they work for have an important role in giving professional help.
+
+People in the community can also help. They can say hello, look out for one another, take part in cultural activities and make places for people to meet.
+
+We hope for a community where people respect each other's roles and help one another.
+
+![Japanese flyer thanking people for coming and giving news of the next meeting](/images/articles/2026/2026-11-30-kcs/thank-you-flyer.jpg)
+
+*The Japanese flyer thanks people who came to the third KCS meeting. The next meeting is planned for Monday, January 25, 2027. A guest speaker will talk about pep talk, a way to give people courage through words.*
+
+*This report is based on what people shared at the November 30 meeting. Read the [original Japanese article](/ja/news/261130-yomitan-youth-center/) for the source text.*

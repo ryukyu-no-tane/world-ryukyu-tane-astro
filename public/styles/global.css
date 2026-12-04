@@ -150,3 +150,8 @@ h1,h2 { font-family:Georgia,'Noto Serif JP','Yu Mincho',serif; }
 .article-body .image-thumbnail img { border-radius:0; }
 .image-thumbnail-hint { font-size:.75rem; opacity:.85; text-decoration:underline; text-underline-offset:.2em; }
 @media(max-width:600px){.journal-header{padding:.75rem 1rem 0}.edition-line{font-size:.65rem}.journal-header .series-nav{gap:.4rem 1rem}}
+
+/* Shared editorial thumbnails: applies to news and special features. */
+main :is(.article-body,[data-editorial-content],article) img:not([data-image-full] img) { max-width:180px; height:auto; }
+main :is(.article-body,[data-editorial-content],article) .image-thumbnail img { width:100%; height:auto; margin:0; border-radius:0; }
+main :is(.article-body,[data-editorial-content],article) img[src*='thank-you-flyer'] { max-width:140px; }

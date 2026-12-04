@@ -16,8 +16,8 @@ const { en = false } = Astro.props;
   const original = dialog.querySelector('.image-dialog-original');
   const close = dialog.querySelector('button');
   let trigger = null;
-  document.querySelectorAll('.article-body img').forEach(img => {
-    if (img.closest('a,button')) return;
+  document.querySelectorAll('main :is(.article-body, [data-editorial-content], article) img').forEach(img => {
+    if (img.closest('a,button,dialog,[data-image-full]')) return;
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'image-thumbnail' + (img.getAttribute('src')?.includes('thank-you-flyer') ? ' image-thumbnail-flyer' : '');

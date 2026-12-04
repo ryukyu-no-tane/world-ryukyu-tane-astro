@@ -1,0 +1,302 @@
+{
+  "generation": {
+    "reading": "ジェネレーション",
+    "meaning": "世代",
+    "pos": "名詞",
+    "plain": "People in one step of a family line."
+  },
+  "genealogy": {
+    "reading": "ジニアロジー",
+    "meaning": "家系・系譜",
+    "pos": "名詞",
+    "plain": "The history of a family and its ancestors."
+  },
+  "ancestor": {
+    "reading": "アンセスター",
+    "meaning": "祖先",
+    "pos": "名詞",
+    "plain": "A family member who lived before you."
+  },
+  "descendant": {
+    "reading": "ディセンダント",
+    "meaning": "子孫",
+    "pos": "名詞",
+    "plain": "A person from a later generation of a family."
+  },
+  "founder": {
+    "reading": "ファウンダー",
+    "meaning": "始祖・創始者",
+    "pos": "名詞",
+    "plain": "A person who starts a family line or organization."
+  },
+  "branch": {
+    "reading": "ブランチ",
+    "meaning": "分家・系統",
+    "pos": "名詞",
+    "plain": "One part of a larger family."
+  },
+  "reunion": {
+    "reading": "リユニオン",
+    "meaning": "再会・親族の集い",
+    "pos": "名詞",
+    "plain": "A meeting of people who have been apart."
+  },
+  "provisional": {
+    "reading": "プロヴィジョナル",
+    "meaning": "暫定的な",
+    "pos": "形容詞",
+    "plain": "Not final; still needing checks."
+  },
+  "reconstruction": {
+    "reading": "リコンストラクション",
+    "meaning": "再構成",
+    "pos": "名詞",
+    "plain": "Making a picture of the past from available evidence."
+  },
+  "relationship": {
+    "reading": "リレイションシップ",
+    "meaning": "続柄・関係",
+    "pos": "名詞",
+    "plain": "The way people are connected."
+  },
+  "historical": {
+    "reading": "ヒストリカル",
+    "meaning": "歴史上の",
+    "pos": "形容詞",
+    "plain": "About the past."
+  },
+  "record": {
+    "reading": "レコード",
+    "meaning": "記録・史料",
+    "pos": "名詞",
+    "plain": "Information kept about something that happened."
+  },
+  "relative": {
+    "reading": "レラティヴ",
+    "meaning": "親族",
+    "pos": "名詞",
+    "plain": "A member of your family."
+  },
+  "preserve": {
+    "reading": "プリザーヴ",
+    "meaning": "保存する・受け継ぐ",
+    "pos": "動詞",
+    "plain": "To keep something safe over time."
+  },
+  "trace": {
+    "reading": "トレイス",
+    "meaning": "たどる",
+    "pos": "動詞",
+    "plain": "To follow a line or find its history."
+  },
+  "representative": {
+    "reading": "レプリゼンタティヴ",
+    "meaning": "代表者",
+    "pos": "名詞",
+    "plain": "A person who acts for a group."
+  },
+  "invitation": {
+    "reading": "インヴィテイション",
+    "meaning": "招待",
+    "pos": "名詞",
+    "plain": "A request to come to an event."
+  },
+  "envoy": {
+    "reading": "エンヴォイ",
+    "meaning": "使節",
+    "pos": "名詞",
+    "plain": "A person sent to represent a ruler or country."
+  },
+  "tribute": {
+    "reading": "トリビュート",
+    "meaning": "進貢・貢ぎ物",
+    "pos": "名詞",
+    "plain": "A formal gift to a ruler or state."
+  },
+  "mission": {
+    "reading": "ミッション",
+    "meaning": "使節団・任務",
+    "pos": "名詞",
+    "plain": "A group sent to do an important job."
+  },
+  "diplomatic": {
+    "reading": "ディプロマティック",
+    "meaning": "外交の",
+    "pos": "形容詞",
+    "plain": "About relations between countries or states."
+  },
+  "interpreter": {
+    "reading": "インタープリター",
+    "meaning": "通訳者",
+    "pos": "名詞",
+    "plain": "A person who helps people speak across languages."
+  },
+  "voyage": {
+    "reading": "ヴォイエッジ",
+    "meaning": "航海",
+    "pos": "名詞",
+    "plain": "A long journey by ship."
+  },
+  "adverse": {
+    "reading": "アドヴァース",
+    "meaning": "不利な・逆向きの",
+    "pos": "形容詞",
+    "plain": "Making something difficult."
+  },
+  "lunar": {
+    "reading": "ルーナー",
+    "meaning": "月の・旧暦の",
+    "pos": "形容詞",
+    "plain": "Related to the moon or a calendar based on it."
+  },
+  "petition": {
+    "reading": "ペティション",
+    "meaning": "嘆願書・請願",
+    "pos": "名詞",
+    "plain": "A formal written request."
+  },
+  "investiture": {
+    "reading": "インヴェスティチャー",
+    "meaning": "冊封・正式な任命",
+    "pos": "名詞",
+    "plain": "A formal act of giving someone a rank or title."
+  },
+  "transcription": {
+    "reading": "トランスクリプション",
+    "meaning": "翻刻・文字起こし",
+    "pos": "名詞",
+    "plain": "A written copy of a text or record."
+  },
+  "concordance": {
+    "reading": "コンコーダンス",
+    "meaning": "対照表",
+    "pos": "名詞",
+    "plain": "A list used to match names or words across records."
+  },
+  "annual": {
+    "reading": "アニュアル",
+    "meaning": "毎年の",
+    "pos": "形容詞",
+    "plain": "Happening once a year."
+  },
+  "verification": {
+    "reading": "ヴェリフィケイション",
+    "meaning": "検証・確認",
+    "pos": "名詞",
+    "plain": "Checking whether something is true."
+  },
+  "independently": {
+    "reading": "インディペンデントリー",
+    "meaning": "独立して",
+    "pos": "副詞",
+    "plain": "Without depending on someone else's work."
+  },
+  "facsimile": {
+    "reading": "ファクシミリ",
+    "meaning": "忠実な複製",
+    "pos": "名詞",
+    "plain": "An exact copy of an original."
+  },
+  "primary": {
+    "reading": "プライマリー",
+    "meaning": "一次の・主要な",
+    "pos": "形容詞",
+    "plain": "First or original, rather than a later copy."
+  },
+  "privacy": {
+    "reading": "プライヴァシー",
+    "meaning": "個人情報・プライバシーの保護",
+    "pos": "名詞",
+    "plain": "Keeping personal information safe."
+  },
+  "readability": {
+    "reading": "リーダビリティ",
+    "meaning": "読みやすさ",
+    "pos": "名詞",
+    "plain": "How easy something is to read."
+  },
+  "identifier": {
+    "reading": "アイデンティファイアー",
+    "meaning": "識別番号・識別子",
+    "pos": "名詞",
+    "plain": "A number or label used to identify something."
+  },
+  "eldest": {
+    "reading": "エルデスト",
+    "meaning": "最年長の",
+    "pos": "形容詞",
+    "plain": "The oldest child in a family."
+  },
+  "succeed": {
+    "reading": "サクシード",
+    "meaning": "継承する",
+    "pos": "動詞",
+    "plain": "To take another person's position after them."
+  },
+  "chart": {
+    "reading": "チャート",
+    "meaning": "図表・系図",
+    "pos": "名詞",
+    "plain": "A drawing that shows information or relationships."
+  },
+  "supplement": {
+    "reading": "サプリメント",
+    "meaning": "補巻・補足",
+    "pos": "名詞",
+    "plain": "An additional part of a book or record."
+  },
+  "opportunity": {
+    "reading": "オポチュニティ",
+    "meaning": "機会",
+    "pos": "名詞",
+    "plain": "A chance to do something."
+  },
+  "compare": {
+    "reading": "コンペア",
+    "meaning": "比較する・照合する",
+    "pos": "動詞",
+    "plain": "To look at two things to see how they match."
+  },
+  "handwritten": {
+    "reading": "ハンドリトゥン",
+    "meaning": "手書きの",
+    "pos": "形容詞",
+    "plain": "Written by hand."
+  },
+  "official": {
+    "reading": "オフィシャル",
+    "meaning": "正式な・公的な",
+    "pos": "形容詞",
+    "plain": "Accepted or authorized by an authority."
+  },
+  "appointment": {
+    "reading": "アポイントメント",
+    "meaning": "任命",
+    "pos": "名詞",
+    "plain": "Giving someone an official position."
+  },
+  "appoint": {
+    "reading": "アポイント",
+    "meaning": "任命する",
+    "pos": "動詞",
+    "plain": "To choose someone for an official job."
+  },
+  "snapshot": {
+    "reading": "スナップショット",
+    "meaning": "ある時点の記録",
+    "pos": "名詞",
+    "plain": "A record of how things look at one time."
+  },
+  "venue": {
+    "reading": "ヴェニュー",
+    "meaning": "会場",
+    "pos": "名詞",
+    "plain": "A place where an event happens."
+  },
+  "edition": {
+    "reading": "エディション",
+    "meaning": "版",
+    "pos": "名詞",
+    "plain": "A particular version of a publication."
+  }
+}

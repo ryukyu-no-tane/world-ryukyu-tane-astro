@@ -115,7 +115,7 @@ const structuredData = article ? {
   </div>
 
   <main class:list={[Astro.props.wide && 'magazine-main']}>
-    {isEnglish && Astro.url.pathname.startsWith('/en/news/') && <EnglishLearning />}
+    {isEnglish && !Astro.props.wide && <EnglishLearning />}
     <slot />
   </main>
   <ImageDialog en={isEnglish} />

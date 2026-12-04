@@ -23,8 +23,8 @@ const dictionary = { ...common, ...(slug === '261130-yomitan-youth-center' ? yom
   const toggle = document.getElementById('learning-toggle');
   const help = document.getElementById('learning-help');
   const dialog = document.getElementById('learning-dialog');
-  const article = document.querySelector('.article-body');
-  if (!article) { document.querySelector('.learning-tools')?.remove(); return; }
+  const article = document.querySelector('main .article-body, main [data-editorial-content], main article');
+  if (!article || typeof dialog?.showModal !== 'function') { document.querySelector('.learning-tools')?.remove(); return; }
   const speak = document.getElementById('learning-speak');
   let current = '', previous = null;
   const lookup = word => {
@@ -36,7 +36,7 @@ const dictionary = { ...common, ...(slug === '261130-yomitan-youth-center' ? yom
     const nodes = [];
     while(walker.nextNode()) {
       const n = walker.currentNode;
-      if (!n.parentElement.closest('a,button,script,style,code,pre,dialog')) nodes.push(n);
+      if (!n.parentElement.closest('a,button,script,style,code,pre,dialog,[lang="ja"],[data-no-learning]')) nodes.push(n);
     }
     for(const n of nodes) {
       const frag = document.createDocumentFragment();
@@ -52,7 +52,7 @@ const dictionary = { ...common, ...(slug === '261130-yomitan-youth-center' ? yom
       if(changed){frag.append(document.createTextNode(n.data.slice(last))); n.replaceWith(frag);}
     }
   }
-  if(article && toggle && dialog) {
+  if(article && toggle && dialog && typeof dialog.showModal === 'function') {
     toggle.addEventListener('change', () => {
       help.hidden=!toggle.checked;
       if(toggle.checked) enable();

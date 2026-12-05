@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { marked } from 'marked';
+import { readFileSync } from 'fs';
+import { resolve } from 'path';
+const body = readFileSync(resolve('src/content/blog/ja/news/261205-kyushu-okinawa-kodomoshien.md'), 'utf-8').replace(/^---[\s\S]*?---\n/, '');
+const html = marked(body);
+---
+<BaseLayout title="子どもの未来を、地域全体で支える｜九州・沖縄地区子ども支援ネットワーク交流学習会" description="喜名キャリア教育学校事業（KCS）、伴走型支援、グループワークと全体交流から、地域全体で子どもを支えるあり方を考えます。" lang="ja" jpHref="/ja/news/261205-kyushu-okinawa-kodomoshien/" enHref="/en/" article={{ datePublished: '2026-12-05', dateModified: '2026-12-05' }}>
+  <p class="article-meta">2026年12月5日 ｜ WORLD2｜沖縄ルネサンス・地域実践レポート</p>
+  <div class="article-body" set:html={html} />
+</BaseLayout>

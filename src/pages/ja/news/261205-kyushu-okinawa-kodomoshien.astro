@@ -8,5 +8,18 @@ const html = marked(body);
 ---
 <BaseLayout title="子どもの未来を、地域全体で支える｜九州・沖縄地区子ども支援ネットワーク交流学習会" description="喜名キャリア教育学校事業（KCS）、伴走型支援、グループワークと全体交流から、地域全体で子どもを支えるあり方を考えます。" lang="ja" jpHref="/ja/news/261205-kyushu-okinawa-kodomoshien/" enHref="/en/" image="/images/articles/2026/2026-12-05-kodomoshien/session-1.jpg" imageAlt="地域キャリア教育の実践報告" article={{ datePublished: '2026-12-05', dateModified: '2026-12-05' }}>
   <p class="article-meta">2026年12月5日 ｜ WORLD2｜沖縄ルネサンス・地域実践レポート</p>
-  <div class="article-body" set:html={html} />
+  <div class="article-body kodomoshien-report" set:html={html} />
 </BaseLayout>
+
+<style is:global>
+  /* Only the two session photographs: 180px × 1.10 = 198px. */
+  main .kodomoshien-report .image-thumbnail:has(img[src="/images/articles/2026/2026-12-05-kodomoshien/session-1.jpg"]),
+  main .kodomoshien-report .image-thumbnail:has(img[src="/images/articles/2026/2026-12-05-kodomoshien/session-2.jpg"]) {
+    width: min(100%, 198px);
+  }
+  main .kodomoshien-report img[src="/images/articles/2026/2026-12-05-kodomoshien/session-1.jpg"],
+  main .kodomoshien-report img[src="/images/articles/2026/2026-12-05-kodomoshien/session-2.jpg"] {
+    max-width: min(100%, 198px);
+    height: auto;
+  }
+</style>

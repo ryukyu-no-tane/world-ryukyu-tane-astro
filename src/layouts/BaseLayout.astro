@@ -32,7 +32,7 @@ const seoTitle = Astro.props.seoTitle ?? title;
 const siteName = isEnglish ? 'Okinawa Renaissance' : '沖縄ルネサンス';
 const fullTitle = seoTitle === siteName ? siteName : `${seoTitle} | ${siteName}`;
 const imageUrl = Astro.props.image ? new URL(Astro.props.image, Astro.site).href : undefined;
-const shareImageUrl = new URL('/kajimaya-og.png', Astro.site).href;
+const shareImageUrl = new URL('/kajimaya-a8-og.png', Astro.site).href;
 const shareImageAlt = isEnglish ? 'Five-color Kajimaya pinwheel' : '五色のカジマヤー';
 const article = Astro.props.article;
 const structuredData = article ? {
@@ -52,7 +52,7 @@ const structuredData = article ? {
 <html lang={lang}>
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/kajimaya.svg" />
+  <link rel="icon" type="image/svg+xml" href="/kajimaya-a8.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />

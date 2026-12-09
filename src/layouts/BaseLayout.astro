@@ -29,7 +29,7 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
 const jpUrl = new URL(jpHref, Astro.site);
 const enUrl = new URL(enHref, Astro.site);
 const seoTitle = Astro.props.seoTitle ?? title;
-const siteName = isEnglish ? 'Ryukyu no Tane' : '琉球のタネ';
+const siteName = isEnglish ? 'Okinawa Renaissance' : '沖縄ルネサンス';
 const fullTitle = seoTitle === siteName ? siteName : `${seoTitle} | ${siteName}`;
 const imageUrl = Astro.props.image ? new URL(Astro.props.image, Astro.site).href : undefined;
 const article = Astro.props.article;
@@ -85,14 +85,15 @@ const structuredData = article ? {
       </nav>
     </div>
     <a href={isEnglish?'/en/':'/ja/'} class="site-title">
-      <span class="logo-main">{isEnglish?'Ryukyu no Tane':'琉球のタネ'}</span>
-      <span class="logo-sub">WORLD2</span>
+      <span class="logo-main">{isEnglish?'Okinawa Renaissance':'沖縄ルネサンス'}</span>
+      <span class="logo-sub">BY RYUKYU NO TANE</span>
     </a>
     <nav class="series-nav" aria-label={isEnglish?'Sections':'記事一覧'}>
       <a href={isEnglish?'/en/':'/ja/'}>{isEnglish?'Home':'ホーム'}</a>
       <a href={(isEnglish?'/en/':'/ja/')+'#latest'}>{isEnglish?'Latest stories':'最新記事'}</a>
       <a href={(isEnglish?'/en/':'/ja/')+'#culture'}>{isEnglish?'History & culture':'歴史と文化'}</a>
       {!isEnglish && <a href="/ja/#memories">沖縄の記憶</a>}
+      <a href={isEnglish?'/en/about/':'/ja/about/'}>{isEnglish?'About':'沖縄ルネサンスとは'}</a>
     </nav>
   </header>
 
@@ -123,14 +124,7 @@ const structuredData = article ? {
 
   <footer>
     <p>© 2026 琉球のタネ / Ryukyu no Tane</p>
-    <p class="site-switch">
-      {isEnglish ? 'Current: ' : '現在：'}
-      <strong>{isEnglish ? 'Astro experimental version' : 'Astro版（試験中）'}</strong>
-      {' ／ '}
-      <a href={isEnglish ? 'https://world.ryukyu-tane.com/en/' : 'https://world.ryukyu-tane.com/ja/'}>
-        {isEnglish ? 'Switch to the Hugo version →' : 'Hugo版に切り替える →'}
-      </a>
-    </p>
+    <p>{isEnglish ? 'Okinawa Renaissance is a project by Ryukyu no Tane.' : '沖縄ルネサンスは、株式会社琉球のタネが運営するプロジェクトです。'}</p>
   </footer>
 
   <script is:raw>

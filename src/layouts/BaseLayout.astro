@@ -94,6 +94,7 @@ const structuredData = article ? {
       <a href={(isEnglish?'/en/':'/ja/')+'#culture'}>{isEnglish?'History & culture':'歴史と文化'}</a>
       {!isEnglish && <a href="/ja/#memories">沖縄の記憶</a>}
       <a href={isEnglish?'/en/about/':'/ja/about/'}>{isEnglish?'About':'沖縄ルネサンスとは'}</a>
+      <a href={isEnglish?'/en/support/':'/ja/support/'}>{isEnglish?'Support':'応援する'}</a>
     </nav>
   </header>
 
@@ -119,7 +120,20 @@ const structuredData = article ? {
   <main class:list={[Astro.props.wide && 'magazine-main']}>
     {isEnglish && !Astro.props.wide && <EnglishLearning />}
     <slot />
+    {article && <aside class="article-support">
+      <p class="article-support-kicker">{isEnglish ? 'SUPPORT OKINAWA RENAISSANCE' : '沖縄ルネサンスを応援する'}</p>
+      <h2>{isEnglish ? 'Help Us Find the Next Seed.' : '次のタネを見つける活動を応援してください。'}</h2>
+      <p>{isEnglish ? 'Stories remain open to everyone. Your voluntary support helps future fieldwork, documentation and translation.' : '記事は基本的に無料で公開します。任意の応援を、次の取材・記録・翻訳につなげます。'}</p>
+      <a class="article-support-link" href={isEnglish?'/en/support/':'/ja/support/'}>{isEnglish ? 'How to support →' : '応援について見る →'}</a>
+    </aside>}
   </main>
+  <style>
+    .article-support{max-width:760px;margin:2rem auto 3rem;padding:1.25rem;border-block:1px solid var(--border)}
+    .article-support-kicker{font-size:.72rem;font-weight:700;letter-spacing:.12em;margin:0 0 .4rem}
+    .article-support h2{font-size:1.15rem;line-height:1.5;margin:.2rem 0 .55rem}
+    .article-support p{line-height:1.8}
+    .article-support-link{font-weight:700;text-underline-offset:.2em}
+  </style>
   <ImageDialog en={isEnglish} />
 
   <footer>

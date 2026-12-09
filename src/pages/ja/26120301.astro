@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { marked } from 'marked';
+import { readFileSync } from 'fs';
+import { resolve } from 'path';
+const body = readFileSync(resolve('src/content/blog/ja/news/2026-12-09-261203-kadena-kokoro-karada.md'), 'utf-8').replace(/^---[\s\S]*?---\n/, '');
+const html = marked(body);
+---
+<BaseLayout title="自分の「こころとからだの電池」を知ろう ― 嘉手納高校で自己理解・他者理解を育む授業" description="嘉手納高校で実施した電池地図・3つのメガネ・対話を通じて、自己理解と他者理解を育む授業の開催レポート。" lang="ja" jpHref="/ja/26120301/" enHref="/en/" image="/images/articles/2026/2026-12-03-kadena-kokoro-karada/event-photo.png" imageAlt="嘉手納高校での授業スライドと黒板に描いたワークシート" article={{ datePublished: '2026-12-09', dateModified: '2026-12-09' }}>
+  <p class="article-meta">2026年12月9日 ｜ 沖縄ルネサンス・教育と学び</p>
+  <div class="article-body" set:html={html} />
+</BaseLayout>

@@ -1,6 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import { writeFile } from 'node:fs/promises';
+import { writeFile, readFile } from 'node:fs/promises';
 
 const site = 'https://renaissance.ryukyu-tane.com';
 const escapeXml = (/** @type {string} */ value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -9,8 +9,11 @@ const searchSitemap = {
   name: 'okinawa-renaissance-search-sitemap',
   hooks: {
     'astro:build:done': async ({ pages, dir }) => {
+      const redirects = await readFile(new URL('_redirects', dir), 'utf8').catch(() => '');
+      const redirected = new Set(redirects.split(/\r?\n/).map(line => line.trim().split(/\s+/)).filter(parts => parts[2] === '301').map(parts => parts[0].replace(/\/?$/, '/')));
       const paths = [...new Set(pages.map(({ pathname }) => '/' + pathname.replace(/^\/+|\/+$/g, '') + '/'))]
         .filter(path => /^\/(ja|en)\//.test(path) && !/\/404\/?$/.test(path))
+        .filter(path => !redirected.has(path))
         .sort();
       const entries = paths.map(path => {
         const ja = path.replace(/^\/en\//, '/ja/');

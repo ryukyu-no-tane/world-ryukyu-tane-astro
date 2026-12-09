@@ -20,3 +20,7 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## Article URL standard
+
+Before article creation, route changes or translation, read `docs/article-url-standard.md` and `src/data/article-ids.json`. Keep published IDs and legacy links intact. Do not duplicate the policy here.

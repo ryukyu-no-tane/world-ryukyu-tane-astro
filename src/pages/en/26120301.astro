@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { marked } from 'marked';
+import { readFileSync } from 'fs';
+import { resolve } from 'path';
+const body = readFileSync(resolve('src/content/blog/en/news/2026-12-09-261203-kadena-kokoro-karada.md'), 'utf-8').replace(/^---[\s\S]*?---\n/, '');
+const html = marked(body);
+---
+<BaseLayout title="Know Your Mind and Body Battery: A Lesson at Kadena High School" description="Students at Kadena High School learn about their energy, talk with classmates and find ways to recharge." lang="en" jpHref="/ja/26120301/" enHref="/en/26120301/" image="/images/articles/2026/2026-12-03-kadena-kokoro-karada/event-photo.png" imageAlt="Lesson slides and a worksheet drawn on the blackboard at Kadena High School" article={{ datePublished: '2026-12-09', dateModified: '2026-12-09' }}>
+  <p class="article-meta">December 9, 2026 · Okinawa Renaissance / Education</p>
+  <p><a href="/ja/26120301/" hreflang="ja" lang="ja">日本語で読む</a></p>
+  <div class="article-body" set:html={html} />
+</BaseLayout>

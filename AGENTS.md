@@ -24,3 +24,5 @@ Consult these guides before working on related tasks:
 ## Article URL standard
 
 Before article creation, route changes or translation, read `docs/article-url-standard.md` and `src/data/article-ids.json`. Keep published IDs and legacy links intact. Do not duplicate the policy here.
+
+For new articles and translations, follow the bilingual publication gate in `docs/article-url-standard.md`.

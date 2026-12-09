@@ -32,6 +32,8 @@ const seoTitle = Astro.props.seoTitle ?? title;
 const siteName = isEnglish ? 'Okinawa Renaissance' : '沖縄ルネサンス';
 const fullTitle = seoTitle === siteName ? siteName : `${seoTitle} | ${siteName}`;
 const imageUrl = Astro.props.image ? new URL(Astro.props.image, Astro.site).href : undefined;
+const shareImageUrl = new URL('/kajimaya-og.png', Astro.site).href;
+const shareImageAlt = isEnglish ? 'Five-color Kajimaya pinwheel' : '五色のカジマヤー';
 const article = Astro.props.article;
 const structuredData = article ? {
   '@context': 'https://schema.org', '@type': 'Article',
@@ -50,7 +52,7 @@ const structuredData = article ? {
 <html lang={lang}>
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+  <link rel="icon" type="image/svg+xml" href="/kajimaya.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
@@ -60,12 +62,16 @@ const structuredData = article ? {
   <meta property="og:url" content={canonicalUrl.href} />
   <meta property="og:site_name" content={siteName} />
   <meta property="og:locale" content={isEnglish ? "en_US" : "ja_JP"} />
-  {imageUrl && <meta property="og:image" content={imageUrl} />}
-  {imageUrl && Astro.props.imageAlt && <meta property="og:image:alt" content={Astro.props.imageAlt} />}
-  <meta name="twitter:card" content={imageUrl ? "summary_large_image" : "summary"} />
+  <meta property="og:image" content={shareImageUrl} />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={shareImageAlt} />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={fullTitle} />
   <meta name="twitter:description" content={description} />
-  {imageUrl && <meta name="twitter:image" content={imageUrl} />}
+  <meta name="twitter:image" content={shareImageUrl} />
+  <meta name="twitter:image:alt" content={shareImageAlt} />
   <script type="application/ld+json" set:html={JSON.stringify(structuredData).replace(/</g, "\\u003c")} />
   <link rel="canonical" href={canonicalUrl} />
   <link rel="alternate" hreflang="ja" href={jpUrl} />

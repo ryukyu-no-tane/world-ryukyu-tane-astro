@@ -2,11 +2,11 @@
 import { defineConfig } from 'astro/config';
 import { writeFile } from 'node:fs/promises';
 
-const site = 'https://world2.ryukyu-tane.com';
+const site = 'https://renaissance.ryukyu-tane.com';
 const escapeXml = (/** @type {string} */ value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 /** @type {import('astro').AstroIntegration} */
 const searchSitemap = {
-  name: 'world2-search-sitemap',
+  name: 'okinawa-renaissance-search-sitemap',
   hooks: {
     'astro:build:done': async ({ pages, dir }) => {
       const paths = [...new Set(pages.map(({ pathname }) => '/' + pathname.replace(/^\/+|\/+$/g, '') + '/'))]

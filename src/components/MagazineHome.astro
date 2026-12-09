@@ -34,9 +34,9 @@ const label=(href:string)=>{const group=groups.find(g=>g.id===section(href));ret
 ---
 <div class="journal">
   <div class="journal-intro">
-    <p class="eyebrow">OKINAWA, JAPAN · WORLD2</p>
-    <h1>{en?'Local wisdom. Global perspectives.':'地域の知恵を、世界の視点へ。'}</h1>
-    <p>{en?'Independent stories and perspectives from Okinawa.':'沖縄の現場から、暮らし・文化・社会の未来を考える。'}</p>
+    <p class="eyebrow">OKINAWA RENAISSANCE · RYUKYU NO TANE</p>
+    <h1>{en?'Finding Seeds for the Future in Okinawa Today.':'今の沖縄から、未来のタネを見つける。'}</h1>
+    <p>{en?'Field notes, stories and practical knowledge from Okinawa—shared with the world.':'沖縄の現場で出会う人・文化・仕事・暮らしの知恵を記録し、世界と分かち合う。'}</p>
   </div>
   <nav class="journal-nav" aria-label={en?'Topics':'記事カテゴリー'}>
     <a href="#latest">{en?'Latest':'最新記事'}</a>
@@ -61,7 +61,7 @@ const label=(href:string)=>{const group=groups.find(g=>g.id===section(href));ret
       <div class="section-heading"><h2>{en?'Explore':'テーマ別に読む'}</h2><span>SECTIONS</span></div>
       {activeGroups.map(group=><section class="topic" id={group.id}><h3>{en?group.en:group.ja}</h3>{cards.filter(item=>section(item.href)===group.id).map(item=><a href={item.href}>{item.title}</a>)}</section>)}
       {!en && <section class="topic" id="memories"><h3>沖縄の記憶 <small>ORAL HISTORY</small></h3><a href="/ja/series-f/2026-06-25-sata-andagi/">サーターアンダギーと廃油の記憶</a><p>戦後沖縄を生き抜いた人々の経験をたどる。</p></section>}
-      <p class="journal-motto">From Okinawa to the world.</p>
+      <p class="journal-motto">Discover. Share. Support. Grow.</p>
     </aside>
   </div>
 </div>

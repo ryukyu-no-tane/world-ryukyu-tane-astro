@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { marked } from 'marked';
+import { readFileSync } from 'fs';
+import { resolve } from 'path';
+
+const body = readFileSync(resolve('src/content/blog/ja/news/2026-12-12-270125-kcs-peptalk.md'), 'utf-8')
+  .replace(/^---[\s\S]*?---\n/, '');
+const html = marked(body);
+---
+
+<BaseLayout
+  title="1月25日 読谷村喜名｜第4回子育て勉強会 はじめてのペップトーク"
+  description="子どもを励ます大人も、励まされていい。読谷村喜名で、子どもと支える大人、地域全体を元気にするペップトークを学ぶ子育て勉強会を開催します。"
+  lang="ja"
+  jpHref="/ja/news/270125-kcs-peptalk/"
+  enHref="/en/"
+  image="/images/articles/2027/2027-01-25-kcs-peptalk/flyer.svg"
+  imageAlt="第4回子育て勉強会 はじめてのペップトーク Web版チラシ"
+  article={{ datePublished: '2026-12-12', dateModified: '2026-12-12' }}
+>
+  <p class="article-meta">2026年12月12日 ｜ WORLD2｜イベント案内</p>
+  <div class="article-body kcs-peptalk-event" set:html={html} />
+</BaseLayout>
+
+<style is:global>
+  main .kcs-peptalk-event img[src="/images/articles/2027/2027-01-25-kcs-peptalk/flyer.svg"] {
+    display: block;
+    width: min(100%, 760px);
+    height: auto;
+    margin: 1.5rem auto 2rem;
+    border-radius: 18px;
+    box-shadow: 0 12px 34px rgba(0,0,0,.12);
+  }
+  main .kcs-peptalk-event .event-notice {
+    margin: 1.25rem 0;
+    padding: 1rem 1.1rem;
+    border-left: 5px solid #d99700;
+    background: #fff8df;
+    border-radius: 10px;
+  }
+</style>

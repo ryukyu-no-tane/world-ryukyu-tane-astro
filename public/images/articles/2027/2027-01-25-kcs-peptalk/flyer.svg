@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1697" viewBox="0 0 1200 1697" role="img" aria-labelledby="title desc">
+<title id="title">第4回 子育て勉強会 はじめてのペップトーク</title>
+<desc id="desc">2027年1月25日月曜日19時から21時、喜名公民館、参加無料。子どもを励ます大人も励まされていい。</desc>
+<defs>
+  <style>
+    .jp{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
+    .green{fill:#176b35}.orange{fill:#f0a000}.red{fill:#df2f26}.ink{fill:#2f241e}.muted{fill:#665f58}
+  </style>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf5"/><stop offset="1" stop-color="#fff7df"/></linearGradient>
+  <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2a8"/><stop offset="1" stop-color="#ffd76a"/></linearGradient>
+</defs>
+<rect width="1200" height="1697" fill="url(#bg)"/>
+<rect x="54" y="42" width="1092" height="54" rx="18" fill="#f4f0e6"/>
+<text x="82" y="78" class="jp ink" font-size="28" font-weight="700">令和8年度 読谷村ふるさとづくり寄付金推進事業</text>
+<rect x="825" y="114" width="320" height="90" rx="28" class="green"/>
+<text x="985" y="148" class="jp" fill="white" font-size="25" text-anchor="middle" font-weight="700">KCS</text>
+<text x="985" y="181" class="jp" fill="white" font-size="24" text-anchor="middle" font-weight="700">喜名地域協育プロジェクト</text>
+
+<circle cx="145" cy="225" r="70" class="red"/><text x="145" y="238" class="jp" fill="white" font-size="34" text-anchor="middle" font-weight="800">第4回</text>
+<text x="245" y="238" class="jp ink" font-size="72" font-weight="900">子育て勉強会</text>
+<rect x="70" y="280" width="1060" height="245" rx="58" fill="url(#sun)"/>
+<text x="600" y="385" class="jp red" font-size="104" text-anchor="middle" font-weight="900">はじめての</text>
+<text x="600" y="488" class="jp red" font-size="122" text-anchor="middle" font-weight="900">ペップトーク</text>
+<text x="600" y="555" class="jp ink" font-size="42" text-anchor="middle" font-weight="700">〜地域のやさしいカタチづくり〜</text>
+<text x="600" y="603" class="jp ink" font-size="34" text-anchor="middle" font-weight="700">言葉の力を学ぶ ペップトーク講座</text>
+
+<text x="600" y="684" class="jp red" font-size="48" text-anchor="middle" font-weight="900">子どもを励ます大人も、励まされていい。</text>
+
+<g transform="translate(72 730)">
+  <rect x="0" y="0" width="235" height="145" rx="36" fill="#fff1c5" stroke="#f0c45c" stroke-width="3"/>
+  <rect x="273" y="0" width="235" height="145" rx="36" fill="#fff1c5" stroke="#f0c45c" stroke-width="3"/>
+  <rect x="546" y="0" width="235" height="145" rx="36" fill="#fff1c5" stroke="#f0c45c" stroke-width="3"/>
+  <rect x="819" y="0" width="235" height="145" rx="36" fill="#fff1c5" stroke="#f0c45c" stroke-width="3"/>
+  <text x="118" y="58" class="jp ink" font-size="31" text-anchor="middle" font-weight="800">子どもを</text><text x="118" y="99" class="jp ink" font-size="31" text-anchor="middle" font-weight="800">元気にする</text>
+  <text x="391" y="58" class="jp ink" font-size="31" text-anchor="middle" font-weight="800">支える大人も</text><text x="391" y="99" class="jp ink" font-size="31" text-anchor="middle" font-weight="800">元気になる</text>
+  <text x="664" y="58" class="jp ink" font-size="31" text-anchor="middle" font-weight="800">大人同士が</text><text x="664" y="99" class="jp ink" font-size="31" text-anchor="middle" font-weight="800">支え合う</text>
+  <text x="936" y="58" class="jp ink" font-size="31" text-anchor="middle" font-weight="800">地域全体で</text><text x="936" y="99" class="jp ink" font-size="31" text-anchor="middle" font-weight="800">子どもを支える</text>
+  <text x="253" y="92" class="jp orange" font-size="50" text-anchor="middle">→</text><text x="526" y="92" class="jp orange" font-size="50" text-anchor="middle">→</text><text x="799" y="92" class="jp orange" font-size="50" text-anchor="middle">→</text>
+</g>
+
+<g transform="translate(68 915)">
+ <rect x="0" y="0" width="500" height="260" rx="38" fill="white" stroke="#e5d7aa" stroke-width="4"/>
+ <text x="42" y="56" class="jp green" font-size="34" font-weight="900">日時・会場</text>
+ <text x="42" y="112" class="jp ink" font-size="38" font-weight="800">2027年1月25日（月）</text>
+ <text x="42" y="164" class="jp red" font-size="48" font-weight="900">19:00〜21:00</text>
+ <text x="42" y="216" class="jp ink" font-size="34" font-weight="800">喜名公民館　参加費 無料</text>
+ <rect x="535" y="0" width="597" height="260" rx="38" fill="#fffdf8" stroke="#e5d7aa" stroke-width="4"/>
+ <text x="570" y="56" class="jp orange" font-size="34" font-weight="900">こんな方におすすめ</text>
+ <text x="570" y="105" class="jp ink" font-size="27">✓ 子どもへの声かけに迷うことがある</text>
+ <text x="570" y="145" class="jp ink" font-size="27">✓ 子どもの可能性をもっと応援したい</text>
+ <text x="570" y="185" class="jp ink" font-size="27">✓ 教育・福祉・地域活動に関わっている</text>
+ <text x="570" y="225" class="jp ink" font-size="27">✓ 支える側も元気になれる方法を知りたい</text>
+</g>
+
+<g transform="translate(68 1210)">
+ <rect x="0" y="0" width="1064" height="290" rx="40" fill="white" stroke="#f0c34d" stroke-width="5"/>
+ <text x="532" y="54" class="jp green" font-size="38" text-anchor="middle" font-weight="900">今回のプログラム</text>
+ <line x1="532" y1="78" x2="532" y2="252" stroke="#d7cda8" stroke-width="3"/>
+ <rect x="36" y="88" width="128" height="48" rx="24" fill="#245bc5"/><text x="100" y="122" class="jp" fill="white" font-size="27" text-anchor="middle" font-weight="800">第1部</text>
+ <text x="190" y="122" class="jp ink" font-size="29" font-weight="800">90分｜ペップトーク講座</text>
+ <text x="42" y="171" class="jp ink" font-size="25">・子どもの可能性を引き出す言葉かけ</text>
+ <text x="42" y="207" class="jp ink" font-size="25">・大人自身を元気にするペップトーク</text>
+ <text x="42" y="243" class="jp ink" font-size="25">・教育・福祉・地域でも使える実践のヒント</text>
+ <rect x="570" y="88" width="128" height="48" rx="24" fill="#e98d00"/><text x="634" y="122" class="jp" fill="white" font-size="27" text-anchor="middle" font-weight="800">第2部</text>
+ <text x="720" y="122" class="jp ink" font-size="29" font-weight="800">30分｜読谷村で、</text>
+ <text x="720" y="158" class="jp ink" font-size="29" font-weight="800">明日からできること</text>
+ <text x="576" y="204" class="jp ink" font-size="24">学びや気づきを共有し、</text>
+ <text x="576" y="239" class="jp ink" font-size="24">自分の立場でできることを考えます。</text>
+</g>
+
+<rect x="68" y="1530" width="1064" height="95" rx="30" fill="#176b35"/>
+<text x="600" y="1588" class="jp" fill="#ffe25a" font-size="38" text-anchor="middle" font-weight="900">地域の子は、地域で守り育てる。</text>
+<text x="600" y="1660" class="jp green" font-size="29" text-anchor="middle" font-weight="800">申込方法は確定次第、WORLD2等でご案内します。</text>
+</svg>

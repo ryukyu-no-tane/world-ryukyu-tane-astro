@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { marked } from 'marked';
+import { readFileSync } from 'fs';
+import { resolve } from 'path';
+const body = readFileSync(resolve('src/content/blog/ja/news/2025-12-19-251213-bungei-furima.md'), 'utf-8').replace(/^---[\s\S]*?---\n/, '');
+const html = marked(body);
+---
+<BaseLayout title="地域の創作から次の学びへ ― 第2回沖縄文芸フリマの記録" description="第2回沖縄文芸フリマの開催記録と収支報告から、地域文化・交流・教育への循環を考える。" lang="ja" jpHref="/ja/25121301/" enHref="/en/25121301/" article={{ datePublished: '2026-12-12', dateModified: '2026-12-12' }}>
+  <p class="article-meta">2025年12月19日 ｜ 地域実践アーカイブ</p>
+  <p><a href="/en/25121301/" hreflang="en" lang="en">Read in English</a></p>
+  <div class="article-body" set:html={html} />
+</BaseLayout>

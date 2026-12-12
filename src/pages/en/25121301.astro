@@ -6,7 +6,7 @@ import { resolve } from 'path';
 const body = readFileSync(resolve('src/content/blog/en/news/2025-12-19-251213-bungei-furima.md'), 'utf-8').replace(/^---[\s\S]*?---\n/, '');
 const html = marked(body);
 ---
-<BaseLayout title="From Local Creative Work to Future Learning: The Second Okinawa Bungei Furima" description="A look at the second Okinawa Bungei Furima and how creative work and community activities can support learning." lang="en" jpHref="/ja/25121301/" enHref="/en/25121301/" article={{ datePublished: '2026-12-12', dateModified: '2026-12-12' }}>
+<BaseLayout title="From Local Creative Work to Future Learning: The Second Okinawa Bungei Furima" description="A look at the second Okinawa Bungei Furima and how creative work and community activities can support learning." lang="en" jpHref="/ja/25121301/" enHref="/en/25121301/" image="/images/articles/2025/2025-12-13-bungei-furima/report.jpg" imageAlt="Photo report from the second Okinawa Bungei Furima, dated December 19, 2025" article={{ datePublished: '2026-12-12', dateModified: '2026-12-12' }}>
   <p class="article-meta">December 19, 2025 · Community archive</p>
   <p><a href="/ja/25121301/" hreflang="ja" lang="ja">日本語で読む</a></p>
   <div class="article-body" set:html={html} />

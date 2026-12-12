@@ -6,7 +6,7 @@ import { resolve } from 'path';
 const body = readFileSync(resolve('src/content/blog/ja/news/2025-12-19-251213-bungei-furima.md'), 'utf-8').replace(/^---[\s\S]*?---\n/, '');
 const html = marked(body);
 ---
-<BaseLayout title="小さな公民館から始まる文化のルネサンス ― ご縁をつなぎ、地域に文化のタネをまく" description="沖縄の公民館で生まれる創作とご縁。第2回文芸フリマの開催記録・収支・準備ノウハウから、地域の自主開催と世界への知識共有を考える。" lang="ja" jpHref="/ja/25121301/" enHref="/en/25121301/" image="/images/articles/2025/2025-12-13-bungei-furima/report.jpg" imageAlt="第2回沖縄文芸フリマの写真付き開催報告（2025年12月19日付）" article={{ datePublished: '2026-12-12', dateModified: '2026-12-12' }}>
+<BaseLayout title="公民館から始まる文化のルネサンス ― ご縁をつなぎ、地域に文化のタネをまく" description="沖縄の公民館で生まれる創作とご縁。第2回文芸フリマの開催記録・収支・準備ノウハウから、地域の自主開催と世界への知識共有を考える。" lang="ja" jpHref="/ja/25121301/" enHref="/en/25121301/" image="/images/articles/2025/2025-12-13-bungei-furima/report.jpg" imageAlt="第2回沖縄文芸フリマの写真付き開催報告（2025年12月19日付）" article={{ datePublished: '2026-12-12', dateModified: '2026-12-12' }}>
   <p class="article-meta">2025年12月19日 ｜ 地域実践アーカイブ</p>
   <p><a href="/en/25121301/" hreflang="en" lang="en">Read in English</a></p>
   <div class="article-body" set:html={html} />

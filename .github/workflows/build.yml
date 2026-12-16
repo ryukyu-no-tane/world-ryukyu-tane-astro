@@ -20,3 +20,9 @@ jobs:
         run: npm ci
       - name: Build
         run: npm run build
+      - name: Verify no sandbox payment link in production output
+        run: |
+          if grep -R -n -E 'buy\.stripe\.com/test_|決済テスト|Payment test — adults only' dist; then
+            echo 'ERROR: Stripe sandbox content in production build' >&2
+            exit 1
+          fi

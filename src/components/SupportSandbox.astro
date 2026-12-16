@@ -1,0 +1,20 @@
+---
+// Local development only. Never render a test link in a production build.
+interface Props { lang: 'ja' | 'en' }
+const { lang } = Astro.props;
+const candidate = import.meta.env.RENAISSANCE_TEST_SUPPORT_URL ?? '';
+const enabled = import.meta.env.DEV && /^https:\/\/buy\.stripe\.com\/test_[A-Za-z0-9]+$/.test(candidate);
+const en = lang === 'en';
+---
+{enabled && (
+  <section class="sandbox-support" aria-label={en ? 'Payment test' : '決済テスト'}>
+    <h2>{en ? 'Payment test — adults only' : '成人向け・決済テスト'}</h2>
+    <p>{en ? 'Test mode only. No real payment. Reading remains free.' : 'テスト専用です。実際の請求はありません。記事は引き続き無料です。'}</p>
+    <a href={candidate} rel="noopener noreferrer">{en ? 'Open Stripe test checkout' : 'Stripeテスト決済へ進む'}</a>
+  </section>
+)}
+<style>
+  .sandbox-support { margin: 1.5rem 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 14px; }
+  .sandbox-support h2 { margin: 0 0 .7rem; font-size: 1.2rem; }
+  .sandbox-support a { display: inline-block; padding: .7rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+</style>

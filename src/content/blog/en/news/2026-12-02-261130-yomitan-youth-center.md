@@ -14,7 +14,7 @@ category: Community and education
 tags: [Yomitan, Youth Support Center, KCS, Community education, Okinawa Renaissance]
 source_url: https://world2.ryukyu-tane.com/ja/news/261130-yomitan-youth-center/
 translated_at: 2026-12-02
-translation_updated_at: 2026-12-02
+translation_updated_at: 2026-12-29
 source: English edition of the WORLD2 Japanese field report, based on presentations and participant feedback at the third KCS parenting seminar
 ---
 
@@ -242,6 +242,10 @@ Children can learn and build relationships outside the classroom, too.
 
 The counselors also told us about some problems. They need places where children can talk in private. It can be hard to get in touch with parents. Children may need extra help after long school holidays.
 
+Counselors have limited days and hours at schools. They told us that it can be hard to help children as soon as they ask for help.
+
+When needed, counselors visit children's homes with teachers and school counselors. They also help children with their daily routines and life at home.
+
 We should not expect individual counselors to do all this work alone.
 
 They also need enough space, enough staff, and good ways to work with other people.
@@ -325,6 +329,10 @@ A staff member from the village's Lifelong Learning Division spoke at the meetin
 
 We learned about a village council that works to help young people grow up safely.
 
+We heard that the council changed its slogan. It went from “Our community raises its children” to “Our community protects and raises its children.”
+
+The whole community has a role in helping children grow. It also has a role in making a safe place for them to live. The change is a way to share that role with local people.
+
 On October 15, 2026, the council had a meeting about children and smartphones.
 
 The title warned adults not to think, "My child will be fine."
@@ -344,6 +352,15 @@ They talked about the good things smartphones give them. They also talked about 
 - Difficulty managing their time
 
 Some students also said that using AI too much may give them less time to think for themselves.
+
+The children also gave examples of the good things about smartphones:
+
+- They can find information and learn.
+- They can ask AI questions and get explanations.
+- They can keep in touch with friends.
+- They can enjoy their hobbies and take a break.
+
+We need to look at more than the risks. It is also important to understand what children value and help them find better ways to use smartphones.
 
 The students gave ideas for dealing with these problems.
 
